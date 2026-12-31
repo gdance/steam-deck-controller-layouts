@@ -1,0 +1,397 @@
+Character,Type,Move,Input notation,Grip,Wheel
+Akuma,Special,Gou Hadoken,QF P,L4,Right pad
+Akuma,Special,Gou Shoryuken,DP P,,Right pad
+Akuma,Special,Tatsumaki,QB K,,Right pad
+Akuma,Special,Dive kick (air),QF K,,Right pad
+Akuma,Special,Teleport forward,DP PP,,Right pad
+Akuma,Special,Teleport back,RD PP,,Right pad
+Akuma,Hyper,Messatsu Gou Hadou,QB PP,L5,Left pad
+Akuma,Hyper,Messatsu Gou Shoryu,QF PP,,Left pad
+Akuma,Hyper,Messatsu Gou Rasen,QF KK,,Left pad
+Akuma,Hyper,Tenma Gou Zankuu (air),QF PP,,Left pad
+Akuma,Hyper,Raging Demon (3 bars),LP LP F LK HP,,Left pad
+Amingo,Special,Wind shout,QF P,L4,Right pad
+Amingo,Special,Plant grab,QB K,,Right pad
+Amingo,Special,Plant punch,QF LK,,Right pad
+Amingo,Special,Plant kick,QF HK,,Right pad
+Amingo,Special,Green cheer,QB P,,Right pad
+Amingo,Hyper,Plant law,QB PP,L5,Left pad
+Amingo,Hyper,Sun blessing,QF KK,,Left pad
+Anakaris,Special,Coffin drop,DD P,L4,Right pad
+Anakaris,Special,Cobra blow,BF P,,Right pad
+Anakaris,Special,Mirror drop,QF P,,Right pad
+Anakaris,Special,Royal judgment (air),QF K,,Right pad
+Anakaris,Hyper,Hyper coffin drop,DD PP,L5,Left pad
+Anakaris,Hyper,Pharaoh cobra,BF PP,,Left pad
+Anakaris,Hyper,Pharaoh magic,HK LP D LK HP,,Left pad
+Anakaris,Hyper,Pharaoh illusion,LP LP F LK HP,,Left pad
+B.B. Hood,Special,Missile (high),CB P,L4,Right pad
+B.B. Hood,Special,Missile (low),CB K,,Right pad
+B.B. Hood,Special,Hop missile,CD P,,Right pad
+B.B. Hood,Special,Shyness strike,QB P,,Right pad
+B.B. Hood,Special,Cheer and fire,DP P,,Right pad
+B.B. Hood,Special,Cheer and fire (kick),DP K,,Right pad
+B.B. Hood,Hyper,Cool Hunting,QF PP,L5,Left pad
+B.B. Hood,Hyper,Beautiful Memory,HF KK,,Left pad
+B.B. Hood,Hyper,Hyper Apple For You,HB KK,,Left pad
+Blackheart,Special,Dark Thunder,HF P,L4,Right pad
+Blackheart,Special,Inferno,HB P,,Right pad
+Blackheart,Hyper,Armageddon,QF PP,L5,Left pad
+Blackheart,Hyper,Judgment Day,QB PP,,Left pad
+Blackheart,Hyper,Heart of Darkness,QF KK,,Left pad
+Cable,Special,Viper Beam,QF P,L4,Right pad
+Cable,Special,Scimitar,DP P,,Right pad
+Cable,Special,Elec-Trap,QB K,,Right pad
+Cable,Special,Sightage,HB P,,Right pad
+Cable,Hyper,Hyper Viper Beam,QF PP,L5,Left pad
+Cable,Hyper,Time Flip,QF KK,,Left pad
+Cammy,Special,Cannon Drill,QF K,L4,Right pad
+Cammy,Special,Cannon Spike,DP K,,Right pad
+Cammy,Special,Hooligan Combination,QB K,,Right pad
+Cammy,Special,Axle Spin Knuckle,QF P,,Right pad
+Cammy,Special,Cannon Revenge,HB P,,Right pad
+Cammy,Special,Cannon Strike (air),QB K,,Right pad
+Cammy,Hyper,Spin Drive Smasher,QF KK,L5,Left pad
+Cammy,Hyper,Hyper Cannon Spike,QB KK,,Left pad
+Cammy,Hyper,Killer Bee Assault,QB PP,,Left pad
+Captain America,Special,Shield Slash,QF P,L4,Right pad
+Captain America,Special,Stars and Stripes,DP P,,Right pad
+Captain America,Special,Charging Star,QF K,,Right pad
+Captain America,Special,Cartwheel,HB P,,Right pad
+Captain America,Hyper,Final Justice,QF PP,L5,Left pad
+Captain America,Hyper,Hyper Charging Star,QF KK,,Left pad
+Captain America,Hyper,Hyper Stars and Stripes,DP PP,,Left pad
+Captain Commando,Special,Captain Fire,QF P,L4,Right pad
+Captain Commando,Special,Captain Corridor,QB P,,Right pad
+Captain Commando,Special,Commando Strike (light),QF LK,,Right pad
+Captain Commando,Special,Commando Strike (heavy),QF HK,,Right pad
+Captain Commando,Special,Commando Strike (Hoover),QF LK+HP,,Right pad
+Captain Commando,Special,Captain Kick,QB K,,Right pad
+Captain Commando,Hyper,Captain Sword,QF PP,L5,Left pad
+Captain Commando,Hyper,Captain Storm,QF KK,,Left pad
+Charlie,Special,Sonic Boom,CB P,L4,Right pad
+Charlie,Special,Somersault Kick,CD K,,Right pad
+Charlie,Special,Moonsault (air),UFQ K,,Right pad
+Charlie,Hyper,Sonic Break,QF PP,L5,Left pad
+Charlie,Hyper,Crossfire Blitz,QF KK,,Left pad
+Charlie,Hyper,Somersault Justice,QB KK,,Left pad
+Chun-Li,Special,Kikoken,HF P,L4,Right pad
+Chun-Li,Special,Tensho Kyaku,DP K,,Right pad
+Chun-Li,Special,Lightning Legs,MASH K,,Right pad
+Chun-Li,Special,Hazanshu,HB K,,Right pad
+Chun-Li,Hyper,Kikosho,QF PP,L5,Left pad
+Chun-Li,Hyper,Senretsu Kyaku,QF KK,,Left pad
+Chun-Li,Hyper,Hazantenshou Kyaku,DP KK,,Left pad
+Colossus,Special,Giant Swing,QF P,L4,Right pad
+Colossus,Special,Power Tackle straight,QF LK,,Right pad
+Colossus,Special,Power Tackle diagonal,QF HK,,Right pad
+Colossus,Hyper,Super Dive,QF PP,L5,Left pad
+Colossus,Hyper,Super Armor,QB PP,,Left pad
+Cyclops,Special,Optic Blast,QF P,L4,Right pad
+Cyclops,Special,Gene Splice,DP P,,Right pad
+Cyclops,Special,Cyclone Kick,QB K,,Right pad
+Cyclops,Special,Optic Sweep,FD P,,Right pad
+Cyclops,Hyper,Mega Optic Blast,QF PP,L5,Left pad
+Cyclops,Hyper,Super Optic Blast,QF KK,,Left pad
+Dan,Special,Gadoken,QF P,L4,Right pad
+Dan,Special,Koryuken,DP P,,Right pad
+Dan,Special,Dankukyaku,QB K,,Right pad
+Dan,Special,Premium Sign,QF K,,Right pad
+Dan,Hyper,Shinku Gadoken,QF PP,L5,Left pad
+Dan,Hyper,Koryu Rekka,QF KK,,Left pad
+Dan,Hyper,Hissho Buraiken,QB KK,,Left pad
+Dan,Hyper,Otoko Michi (3 bars),HP LK B LP LP,,Left pad
+Dhalsim,Special,Yoga Fire,QF P,L4,Right pad
+Dhalsim,Special,Yoga Blast,HB K,,Right pad
+Dhalsim,Special,Yoga Flame,HB P,,Right pad
+Dhalsim,Special,Teleport forward,DP PP,,Right pad
+Dhalsim,Special,Teleport back,RD PP,,Right pad
+Dhalsim,Special,Levitate,QB KK,,Right pad
+Dhalsim,Hyper,Yoga Inferno,QF PP,L5,Left pad
+Dhalsim,Hyper,Yoga Strike,QF KK,,Left pad
+Doctor Doom,Special,Plasma Beam,QF P,L4,Right pad
+Doctor Doom,Special,Molecular Shield,HB K,,Right pad
+Doctor Doom,Special,Photon Shot,HB P,,Right pad
+Doctor Doom,Hyper,Electric Cage,QF PP,L5,Left pad
+Doctor Doom,Hyper,Photon Array,HB PP,,Left pad
+Doctor Doom,Hyper,Sphere Flame,QF KK,,Left pad
+Felicia,Special,Rolling Buckler,QF P,L4,Right pad
+Felicia,Special,Delta Kick,DP K,,Right pad
+Felicia,Special,Sand Splash,QF K,,Right pad
+Felicia,Special,Cat Spike,DP P,,Right pad
+Felicia,Special,Hell Cat,HB K,,Right pad
+Felicia,Hyper,Dancing Flash,QF PP,L5,Left pad
+Felicia,Hyper,Please Help Me,QB KK,,Left pad
+Felicia,Hyper,Super Sand Splash,QF KK,,Left pad
+Gambit,Special,Kinetic Card,QF P,L4,Right pad
+Gambit,Special,Trick Card,QB P,,Right pad
+Gambit,Special,Cajun Slash,DP P,,Right pad
+Gambit,Special,Cajun Strike,CD K,,Right pad
+Gambit,Special,Cajun Escape,CD P,,Right pad
+Gambit,Hyper,Royal Flush,QF PP,L5,Left pad
+Gambit,Hyper,Cajun Explosion forward,QF KK,,Left pad
+Gambit,Hyper,Cajun Explosion back,QB KK,,Left pad
+Guile,Special,Sonic Boom,CB P,L4,Right pad
+Guile,Special,Somersault Kick,CD K,,Right pad
+Guile,Special,Air somersault (air),DU K,,Right pad
+Guile,Hyper,Sonic Hurricane,QF PP,L5,Left pad
+Guile,Hyper,Somersault Strike,QB KK,,Left pad
+Guile,Hyper,Crossfire Assault (air),QF KK,,Left pad
+Hayato,Special,Shiden,QF P,L4,Right pad
+Hayato,Special,Guren,DP P,,Right pad
+Hayato,Special,Shirotora Hou,BF PP,,Right pad
+Hayato,Hyper,Rasetsu Zan,QF PP,L5,Left pad
+Hayato,Hyper,Engetsu,QF KK,,Left pad
+Hayato,Hyper,Plasma Field,QB KK,,Left pad
+Hayato,Hyper,Black Hayato (3 bars),LP HP B LK HK,,Left pad
+Hulk,Special,Gamma Slam,QF P,L4,Right pad
+Hulk,Special,Gamma Charge,CB K,,Right pad
+Hulk,Special,Anti-Air Gamma Charge,CD K,,Right pad
+Hulk,Special,Gamma Tornado,HB P,,Right pad
+Hulk,Hyper,Gamma Wave,QF PP,L5,Left pad
+Hulk,Hyper,Gamma Crush,QB PP,,Left pad
+Hulk,Hyper,Gamma Quake,QF KK,,Left pad
+Iceman,Special,Ice Beam,QF P,L4,Right pad
+Iceman,Special,Ice Avalanche,QF K,,Right pad
+Iceman,Special,Ice Fist,QB P,,Right pad
+Iceman,Hyper,Arctic Attack,QF PP,L5,Left pad
+Iron Man,Special,Unibeam,QF P,L4,Right pad
+Iron Man,Special,Repulsor Blast,HB P,,Right pad
+Iron Man,Special,Smart Bomb,HP+LK,,Right pad
+Iron Man,Special,Flight,QB KK,,Right pad
+Iron Man,Hyper,Proton Cannon,QF PP,L5,Left pad
+Jill,Special,Shoulder Charge,QF P,L4,Right pad
+Jill,Special,Grenade Launcher,DP P,,Right pad
+Jill,Special,Gun reversal,HB P,,Right pad
+Jill,Special,Zombie,QB LK,,Right pad
+Jill,Special,Flaming zombie,QB HK,,Right pad
+Jill,Special,Zombie dog,QF LK,,Right pad
+Jill,Special,Crow,QF HK,,Right pad
+Jill,Hyper,Hyper Charge,QF PP,L5,Left pad
+Jill,Hyper,Rocket Launcher,QF KK,,Left pad
+Jill,Hyper,T-002 Tyrant,QB KK,,Left pad
+Jin,Special,Saotome Typhoon,CB P,L4,Right pad
+Jin,Special,Saotome Crush,HB K,,Right pad
+Jin,Special,Saotome Dynamite,CD P,,Right pad
+Jin,Hyper,Blodia Punch,QF PP,L5,Left pad
+Jin,Hyper,Blodia Vulcan,QB PP,,Left pad
+Jin,Hyper,Saotome Cyclone,QF KK,,Left pad
+Juggernaut,Special,Juggernaut Punch,HF P,L4,Right pad
+Juggernaut,Special,Earthquake Punch,FD P,,Right pad
+Juggernaut,Special,Body Press,HF K,,Right pad
+Juggernaut,Special,Power Up,DP PP,,Right pad
+Juggernaut,Hyper,Headcrush,QF PP,L5,Left pad
+Ken,Special,Hadoken,QF P,L4,Right pad
+Ken,Special,Shoryuken,DP P,,Right pad
+Ken,Special,Tatsumaki,QB K,,Right pad
+Ken,Special,Forward roll,QB P,,Right pad
+Ken,Hyper,Shoryureppa,QF PP,L5,Left pad
+Ken,Hyper,Shinryuken,QF KK,,Left pad
+Ken,Hyper,Shippu Jinrai Kyaku,QB KK,,Left pad
+M. Bison,Special,Psycho Shot,HF P,L4,Right pad
+M. Bison,Special,Double Knee Press,HF K,,Right pad
+M. Bison,Special,Psycho Field,HB P,,Right pad
+M. Bison,Special,Head Press,CD K,,Right pad
+M. Bison,Special,Somersault Skull Dive,CD P,,Right pad
+M. Bison,Special,Flight,QB KK,,Right pad
+M. Bison,Hyper,Psycho Crusher,QF PP,L5,Left pad
+M. Bison,Hyper,Psycho Explosion,HB PP,,Left pad
+M. Bison,Hyper,Knee Press Nightmare,QF KK,,Left pad
+Magneto,Special,EM Disruptor,HF P,L4,Right pad
+Magneto,Special,Hyper Gravitation,HB K,,Right pad
+Magneto,Special,Magnetic Force Field,HF K,,Right pad
+Magneto,Special,Magnetic Blast (air),UFQ P,,Right pad
+Magneto,Special,Flight,QB KK,,Right pad
+Magneto,Hyper,Magnetic Shockwave,QF PP,L5,Left pad
+Magneto,Hyper,Magnetic Tempest,QF KK,,Left pad
+Marrow,Special,Bone-A-Rang,QF P,L4,Right pad
+Marrow,Special,Tearing Spine,DP P,,Right pad
+Marrow,Special,Ricochet Slash,QB K,,Right pad
+Marrow,Special,Ride and Slash,HB P,,Right pad
+Marrow,Hyper,Stinger Bones,QF PP,L5,Left pad
+Marrow,Hyper,Bone Baste,QB PP,,Left pad
+Mega Man,Special,Item Attack,QF P,L4,Right pad
+Mega Man,Special,Rock Upper,DP P,,Right pad
+Mega Man,Special,Rock Ball,QF K,,Right pad
+Mega Man,Special,Tornado Hold,DP K,,Right pad
+Mega Man,Special,Leaf Shield,QB K,,Right pad
+Mega Man,Hyper,Hyper Mega Man,QF PP,L5,Left pad
+Mega Man,Hyper,Rush Drill,QF KK,,Left pad
+Mega Man,Hyper,Beat Plane,QB PP,,Left pad
+Morrigan,Special,Soul Fist,QF P,L4,Right pad
+Morrigan,Special,Shadow Blade,DP P,,Right pad
+Morrigan,Special,Vector Drain,HB P,,Right pad
+Morrigan,Special,Shell Kick (air),QB K,,Right pad
+Morrigan,Hyper,Soul Eraser,QF PP,L5,Left pad
+Morrigan,Hyper,Silhouette Blade,DP PP,,Left pad
+Morrigan,Hyper,Darkness Illusion,QF KK,,Left pad
+Omega Red,Special,Carbonadium Coil,QF P,L4,Right pad
+Omega Red,Special,Upward Coil,QF PP,,Right pad
+Omega Red,Special,Coil kick (air),QF K,,Right pad
+Omega Red,Special,Underground Strike (close),DB+HK,,Right pad
+Omega Red,Special,Underground Strike (far),DF+HK,,Right pad
+Omega Red,Hyper,Omega Destroyer,QB PP,L5,Left pad
+Omega Red,Hyper,Omega Smasher (air),QB PP,,Left pad
+Psylocke,Special,Psy-Blast,QF P,L4,Right pad
+Psylocke,Special,Psy-Blade Spin,QF K,,Right pad
+Psylocke,Special,Ninjutsu,HB P,,Right pad
+Psylocke,Hyper,Psy-Thrust,QF PP,L5,Left pad
+Psylocke,Hyper,Psy-Maelstrom,QF KK,,Left pad
+Psylocke,Hyper,Kochou Gakure,QB KK,,Left pad
+Rogue,Special,Repeating Punch,QF P,L4,Right pad
+Rogue,Special,Rising Punch,DP P,,Right pad
+Rogue,Special,Power Dive,DP K,,Right pad
+Rogue,Special,Power Drain,QB K,,Right pad
+Rogue,Hyper,Good Night Sugar,QF PP,L5,Left pad
+Roll,Special,Fireball,QF P,L4,Right pad
+Roll,Special,Flower Bomb,DP P,,Right pad
+Roll,Special,Item Attack,QB P,,Right pad
+Roll,Special,Rock Ball,QF K,,Right pad
+Roll,Special,Tornado Hold,DP K,,Right pad
+Roll,Special,Leaf Shield,QB K,,Right pad
+Roll,Hyper,Hyper Roll,QF PP,L5,Left pad
+Roll,Hyper,Rush Drill,QF KK,,Left pad
+Roll,Hyper,Beat Plane,QB PP,,Left pad
+Ruby Heart,Special,Shovel Shell,QF P,L4,Right pad
+Ruby Heart,Special,Phantom,QB K,,Right pad
+Ruby Heart,Special,Supremation,QF K,,Right pad
+Ruby Heart,Special,Anchor Grab,HB HP,,Right pad
+Ruby Heart,Special,Anchor Throw,HB LP,,Right pad
+Ruby Heart,Hyper,Hyper Shovel Shell,QF PP,L5,Left pad
+Ruby Heart,Hyper,Mille Fantome,QB KK,,Left pad
+Ruby Heart,Hyper,Pirate Knell,QF KK,,Left pad
+Ruby Heart,Hyper,Tour de Magie,HK LP D LK HP,,Left pad
+Ryu,Special,Hadoken,QF P,L4,Right pad
+Ryu,Special,Shoryuken,DP P,,Right pad
+Ryu,Special,Tatsumaki,QB K,,Right pad
+Ryu,Hyper,Shinku Hadoken,QF PP,L5,Left pad
+Ryu,Hyper,Shinku Tatsumaki,QB KK,,Left pad
+Ryu,Hyper,Shin Shoryuken,DP PP,,Left pad
+Sabretooth,Special,Berserker Claw,QF P,L4,Right pad
+Sabretooth,Special,Wild Fang,HB P,,Right pad
+Sabretooth,Special,Armed Birdie,HB K,,Right pad
+Sabretooth,Hyper,Berserker Claw X,QF PP,L5,Left pad
+Sabretooth,Hyper,Heavy Armed Birdie,HB KK,,Left pad
+Sabretooth,Hyper,Weapon X Dash,DP PP,,Left pad
+Sakura,Special,Shouoken,QF P,L4,Right pad
+Sakura,Special,Hadoken,QB P,,Right pad
+Sakura,Special,Shunpu Kyaku,QB K,,Right pad
+Sakura,Special,Dark Sakura switch,RD LK,,Right pad
+Sakura,Hyper,Midare Zakura (normal),QF PP,L5,Left pad
+Sakura,Hyper,Shinku Hadoken (normal),QB PP,,Left pad
+Sakura,Hyper,Haru Ichiban,QB KK,,Left pad
+Sakura,Hyper,Dark Sakura Demon,LP LP F LK HP,,Left pad
+Sentinel,Special,Rocket Punch low,QF LP,L4,Right pad
+Sentinel,Special,Rocket Punch diagonal,DP P,,Right pad
+Sentinel,Special,Sentinel Force,QF K,,Right pad
+Sentinel,Special,Flight,QB KK,,Right pad
+Sentinel,Hyper,Plasma Storm,QF PP,L5,Left pad
+Sentinel,Hyper,Hyper Sentinel Force,QF KK,,Left pad
+Sentinel,Hyper,Hard Drive (air),QF PP,,Left pad
+Servbot,Special,Servbot Fire,QF P,L4,Right pad
+Servbot,Special,Call for Help rush,QB LP,,Right pad
+Servbot,Special,Call for Help seize,QB HP,,Right pad
+Servbot,Special,Call for Help air,QB K,,Right pad
+Servbot,Special,Robot Attack,QF K,,Right pad
+Servbot,Hyper,Lunch Rush,QF PP,L5,Left pad
+Servbot,Hyper,King Servbot,QF KK,,Left pad
+Shuma-Gorath,Special,Mystic Stare,CB P,L4,Right pad
+Shuma-Gorath,Special,Mystic Smash,CB K,,Right pad
+Shuma-Gorath,Special,Devitalization,HB K,,Right pad
+Shuma-Gorath,Hyper,Chaos Dimension (then grab),QF PP,L5,Left pad
+Shuma-Gorath,Hyper,Chaos Split,QF KK,,Left pad
+Silver Samurai,Special,Shuriken,QF P,L4,Right pad
+Silver Samurai,Special,Sword Flurry,DP P,,Right pad
+Silver Samurai,Hyper,Super Shuriken,QF PP,L5,Left pad
+Silver Samurai,Hyper,Raimeiken,QF KK,,Left pad
+Silver Samurai,Hyper,Lightning Sword,QB P,,Left pad
+Silver Samurai,Hyper,Ice Sword,QB LK,,Left pad
+Silver Samurai,Hyper,Fire Sword,QB HK,,Left pad
+SonSon,Special,Staff Spin,QF P,L4,Right pad
+SonSon,Special,Staff Strike,DP P,,Right pad
+SonSon,Special,Wall Run,QB K,,Right pad
+SonSon,Special,Bottle Cook,HB P,,Right pad
+SonSon,Special,Rapid Staff,MASH P,,Right pad
+SonSon,Hyper,Tenchi Tsukan,QF PP,L5,Left pad
+SonSon,Hyper,Pow,QF KK,,Left pad
+SonSon,Hyper,En Ou,QB PP,,Left pad
+Spider-Man,Special,Web Ball,QF P,L4,Right pad
+Spider-Man,Special,Spider Sting,DP P,,Right pad
+Spider-Man,Special,Web Swing,QB K,,Right pad
+Spider-Man,Special,Web Throw,HB P,,Right pad
+Spider-Man,Hyper,Maximum Spider,QF PP,L5,Left pad
+Spider-Man,Hyper,Crawler Assault,QF KK,,Left pad
+Spider-Man,Hyper,Ultimate Web Throw,QB PP,,Left pad
+Spiral,Special,Dancing Sword,HB P,L4,Right pad
+Spiral,Special,Sword throw forward (after dance),QF LP,,Right pad
+Spiral,Special,Sword throw up (after dance),QF HP,,Right pad
+Spiral,Special,Sword circle (after dance),QF LK,,Right pad
+Spiral,Special,Six-way swords (after dance),QF HK,,Right pad
+Spiral,Special,Six-hand Grapple,DP P,,Right pad
+Spiral,Hyper,Stampede Sword,QF PP,L5,Left pad
+Spiral,Hyper,Metamorphosis (then punch),QB PP,,Left pad
+Spiral,Hyper,Speed Dance,QB KK,,Left pad
+Spiral,Hyper,Strength Dance,QF KK,,Left pad
+Storm,Special,Whirlwind,QF K,L4,Right pad
+Storm,Special,Double Typhoon,HB K,,Right pad
+Storm,Special,Lightning Attack,HP+LK,,Right pad
+Storm,Special,Lightning Sphere (air),QB P,,Right pad
+Storm,Special,Flight,QB KK,,Right pad
+Storm,Hyper,Ice Storm,QB PP,L5,Left pad
+Storm,Hyper,Lightning Storm,HF PP,,Left pad
+Strider Hiryu,Special,Ameno Murakumo,QF P,L4,Right pad
+Strider Hiryu,Special,Gram,DP P,,Right pad
+Strider Hiryu,Special,Formation A,QF K,,Right pad
+Strider Hiryu,Special,Formation B,CB P,,Right pad
+Strider Hiryu,Special,Formation C,CB K,,Right pad
+Strider Hiryu,Special,Warp,QB K,,Right pad
+Strider Hiryu,Special,Wall cling,QB P,,Right pad
+Strider Hiryu,Hyper,Ouroboros,QF PP,L5,Left pad
+Strider Hiryu,Hyper,Legion,QF KK,,Left pad
+Strider Hiryu,Hyper,Ragnarok,DP PP,,Left pad
+Thanos,Special,Titan Crash,QF P,L4,Right pad
+Thanos,Special,Death Sphere,QF K,,Right pad
+Thanos,Hyper,Gauntlet Power,QF PP,L5,Left pad
+Thanos,Hyper,Gauntlet Reality,QB PP,,Left pad
+Thanos,Hyper,Gauntlet Space,QF KK,,Left pad
+Thanos,Hyper,Gauntlet Soul,QB KK,,Left pad
+Tron Bonne,Special,Bonne Strike,QF K,L4,Right pad
+Tron Bonne,Special,Shikidan,QF P,,Right pad
+Tron Bonne,Special,Servbot Launch,DP P,,Right pad
+Tron Bonne,Hyper,Lunch Rush,QF PP,L5,Left pad
+Tron Bonne,Hyper,King Servbot,QB PP,,Left pad
+Venom,Special,Venom Fang,QF P,L4,Right pad
+Venom,Special,Web Throw,HB P,,Right pad
+Venom,Special,Venom Rush,QF K,,Right pad
+Venom,Hyper,Venom Wave,QF PP,L5,Left pad
+Venom,Hyper,Death Bite,QF KK,,Left pad
+War Machine,Special,Shoulder Cannon,QF P,L4,Right pad
+War Machine,Special,Missile Cannon,QF K,,Right pad
+War Machine,Special,Repulsor Blast,HB P,,Right pad
+War Machine,Special,Smart Bomb,HP+LK,,Right pad
+War Machine,Special,Flight,QB KK,,Right pad
+War Machine,Hyper,Proton Cannon,QF PP,L5,Left pad
+War Machine,Hyper,War Destroyer,QF KK,,Left pad
+Wolverine,Special,Berserker Barrage,QF P,L4,Right pad
+Wolverine,Special,Berserker Slash,QB P,,Right pad
+Wolverine,Special,Tornado Claw,DP P,,Right pad
+Wolverine,Special,Drill Claw,LK+HP,,Right pad
+Wolverine,Hyper,Berserker Barrage X,QF PP,L5,Left pad
+Wolverine,Hyper,Weapon X,DP PP,,Left pad
+Wolverine,Hyper,Fatal Claw,DP KK,,Left pad
+Wolverine,Hyper,Speed Up,QF KK,,Left pad
+Wolverine (bone),Special,Berserker Barrage,QF P,L4,Right pad
+Wolverine (bone),Special,Tornado Claw,DP P,,Right pad
+Wolverine (bone),Special,Drill Claw,LK+HP,,Right pad
+Wolverine (bone),Hyper,Berserker Barrage X,QF PP,L5,Left pad
+Wolverine (bone),Hyper,Weapon X,DP PP,,Left pad
+Zangief,Special,Double Lariat,PP,L4,Right pad
+Zangief,Special,Quick Lariat,KK,,Right pad
+Zangief,Special,Banishing Flat,DP P,,Right pad
+Zangief,Special,Aerial Russian Slam,DP K,,Right pad
+Zangief,Special,Screw Pile Driver,SP P,,Right pad
+Zangief,Special,Flying Power Bomb,HF K,,Right pad
+Zangief,Special,Vodka Fire (iron),QF P,,Right pad
+Zangief,Hyper,Final Atomic Buster,SP PP,L5,Left pad
+Zangief,Hyper,Iron Body switch,RD LK,,Left pad
+Zangief,Hyper,Ultra Buster / Siberian,SP KK,,Left pad

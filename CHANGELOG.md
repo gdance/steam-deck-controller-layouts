@@ -1,5 +1,14 @@
 # Changelog
 
+## MvC2 Arcade v1.0 BETA — experimental
+- Added a standalone game package for Marvel vs. Capcom Fighting Collection: Arcade Classics (Marvel vs. Capcom 2).
+- All 56 playable fighters, 396 selected named special/hyper entries, mirrored directions and 123 action sets.
+- Universal mode with native Special/Hyper bindings, two trackpad wheels, left-grip special/hyper shortcuts, and right-grip tap assists/hold tags.
+- L3 returns to universal mode; R3 swaps named facing. Named profiles require manual fighter selection after a tag.
+- Includes 90 original typographic icons, generator, guide, and move/shortcut charts.
+- Static checks and mock installer tests passed. Steam Input parsing, gamepad mapping assumptions and gameplay timing require physical Deck verification. Offline/training use only.
+- Other game packages and updater scripts remain unchanged.
+
 ## UMK3 Arcade v1.2 BETA
 - All 96 existing special/utility inputs accessible via grip shortcuts in both directions.
 - 13 additional hold shortcuts across fighters with more than four specials; all other fighters retain their instant-press shortcuts.
