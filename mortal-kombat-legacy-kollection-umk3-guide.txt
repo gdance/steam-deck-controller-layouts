@@ -1,4 +1,4 @@
-UMK3 ARCADE — CHARACTER SPECIALS v1.1 BETA
+UMK3 ARCADE — CHARACTER SPECIALS v1.2 BETA
 For Mortal Kombat: Legacy Kollection (Steam app 3454980)
 Steam Deck / Steam Input — left-handed friendly
 Experimental; intended for offline play and training. No game files modified.
@@ -8,7 +8,7 @@ INSTALL
    Alternatively, extract this package and run bash install.sh once.
 2. Restart Steam or reboot the Deck.
 3. In Gaming Mode, open Mortal Kombat: Legacy Kollection's Controller Settings.
-   Browse Templates, choose UMK3 Arcade - Character Specials v1.1 BETA,
+   Browse Templates, choose UMK3 Arcade - Character Specials v1.2 BETA,
    then apply it. It does not replace the Warcraft template.
 4. Launch Ultimate Mortal Kombat 3 — standard arcade version — offline.
    Keep default in-game controller mapping. Check the four attacks first.
@@ -27,9 +27,13 @@ View (two squares)     Select / normal game function
 Right trackpad         Character picker or current fighter's special moves
 Left trackpad          Finishers + Mercy (only after choosing fighter)
 R3 (right stick click) Switch facing in a fighter profile
-L4 / R4 / L5 / R5      First four listed special moves (if available)
+L4 / R4 / L5 / R5      All listed specials via press, tap or hold
 All buttons retain normal gamepad inputs during character selection.
-Unused grip buttons have no function.
+Unused grip buttons have no function. See GRIP SHORTCUTS.csv for all
+23 fighters. If a grip has a hold action, tapping triggers on release;
+hold about 250ms until the first haptic pulse and release promptly.
+A prolonged hold may extend the emitted inputs and disrupt the combo.
+Grips with no hold action fire immediately as in v1.1.
 
 HOW TO SELECT A CHARACTER
 Select the character normally in the game, then touch the RIGHT trackpad.
@@ -56,22 +60,30 @@ Left trackpad: fatalities/other finishers and Mercy where applicable.
 EXAMPLE: UNMASKED SUB-ZERO
 L4  Freeze              R4  Slide
 L5  Ice clone           R5  Ice shower
-Right trackpad: also front and behind ice showers.
+L4 hold: front ice shower. R4 hold: behind ice shower.
+Right trackpad: all six specials.
 With Classic Sub-Zero, L4 is Freeze, R4 Slide, L5 Ground freeze;
 R5 is unassigned.
 
-EXAMPLE: KANO (v1.1 adds Upward Cannonball)
-L4  Knife throw         R4  Knife swipe
-L5  Choke grab          R5  Cannonball (charge)
-Right trackpad: the same four moves, Air throw (air), Upward cannonball,
-Face left/right and Choose fighter. Upward cannonball is the new sixth
-special entry; select it while standing and facing the correct direction.
-Manual input: toward, down, toward, Y (high kick). No charge required.
+EXAMPLE: KANO (v1.2 tap/hold shortcuts)
+L4 tap    Knife throw        L4 hold   Air throw (air)
+R4 tap    Cannonball (charge) R4 hold   Upward cannonball
+L5 press  Choke grab         R5 press  Knife swipe
+Kano's regular Cannonball uses an automatic low-kick charge (3.2s); wait
+for the input to finish before launching another move.
+R4 hold: hold approximately 250ms and release promptly after the first
+haptic pulse. Try with movement controls released while standing. This is
+an experimental long-press macro; if it misfires, the proven radial
+Upward cannonball is still available. The command itself is unmodified:
+toward, down, toward, Y (high kick). No charge required for upward.
 If knife throw and knife swipe appear swapped, click R3 to change facing.
-Version 1.0 remains available for rollback. No other moves changed.
+v1.1 remains available for rollback. All radial commands are unchanged.
 
 HOW TO EXECUTE A MOVE
-One grip press or a deliberate trackpad click attempts the full sequence.
+One grip press/tap/brief hold or a deliberate trackpad click attempts the
+full sequence. Tap and hold are mutually exclusive by design using Steam
+Input's interruptible Release Press and Long Press activators. Long Press
+has a different activation lifetime from Start Press; keep holds brief.
 Release movement/attack/block/run controls before launching a sequence.
 Do not spam buttons: wait for the sequence and animation to finish.
 The charge moves (Mileena's sai, Kano's cannonball, Liu Kang's bicycle,
@@ -125,8 +137,8 @@ FIRST TEST (please test before relying on the whole layout)
 VERIFICATION
 The VDF has been generated, parsed back, checked for unique group IDs,
 valid preset targets, controller inputs, mirrored directions, key timing,
-and installed into a mock Steam directory. It has NOT been loaded into
-Steam Input or tested in a physical copy of Legacy Kollection. Delayed
-Start Press macros, hold moves, wheel labels and action set changes are
-experimental. The installer does not modify game files, activate the
+and installed into a mock Steam directory. v1.1 Upward cannonball on the
+radial menu was reported working on a physical Deck. This v1.2 tap/hold
+implementation has not yet been tested in the Steam client or in-game;
+short release/long activation timing is experimental. Test Kano first. The installer does not modify game files, activate the
 template, or publish it to Steam Community.

@@ -1,5 +1,12 @@
 # Changelog
 
+## UMK3 Arcade v1.2 BETA
+- All 96 existing special/utility inputs accessible via grip shortcuts in both directions.
+- 13 additional hold shortcuts across fighters with more than four specials; all other fighters retain their instant-press shortcuts.
+- Kano R4 tap = charged Cannonball; R4 hold = Upward Cannonball. Knife Swipe moved to R5, and Air Throw assigned to L4 hold.
+- All radial menus, normal gamepad controls and finishers retained. Added a full per-fighter shortcut chart.
+- Static checks and mock upgrade from v1.1 passed. Tap/hold activator timing is experimental; actual gameplay not yet verified.
+
 ## Quieter desktop updater
 - Desktop shortcuts launch the updater without inherited LD_PRELOAD entries, preventing repeated Steam overlay wrong-ELF-class warnings.
 - Installer scripts remove only the Steam overlay library from their inherited preloads. Genuine Git, ZIP and installation errors are still displayed.

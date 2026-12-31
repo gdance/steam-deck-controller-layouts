@@ -16,15 +16,16 @@ A collection of Steam Input templates for Steam and non-Steam games. Includes le
 
 ## Mortal Kombat: Legacy Kollection — Ultimate Mortal Kombat 3
 
-**Latest: v1.1 BETA, standard arcade version only.** Character picker with 23 fighter profiles, both facing directions, 96 special/utility inputs, 114 selected finishers, and Mercy. Standard gamepad inputs are retained; right trackpad = character/specials wheel, left trackpad = finishers, grip buttons = four quick specials, R3 = swap facing.
+**Latest: v1.2 BETA, standard arcade version only.** Character picker with 23 fighter profiles, both facing directions, 96 special/utility inputs, 114 selected finishers, and Mercy. Standard gamepad inputs are retained; right trackpad = character/specials wheel, left trackpad = finishers, grip buttons = tap/hold shortcuts for all 96 listed special/utility inputs, R3 = swap facing.
 
 - [Complete game package (ZIP)](mortal-kombat-legacy-kollection-umk3.zip)
 - [Controls and installation guide](mortal-kombat-legacy-kollection-umk3-guide.txt)
 - [Move inventory](mortal-kombat-legacy-kollection-umk3-move-inventory.csv)
+- [Grip shortcut chart for all fighters](mortal-kombat-legacy-kollection-umk3-grip-shortcuts.csv)
 
-Use your existing **Update Controller Layouts** Desktop shortcut, restart Steam, and apply **UMK3 Arcade - Character Specials v1.1 BETA** to Mortal Kombat: Legacy Kollection only. This is an experimental offline/training profile: static and mock installer checks passed, but the Steam Input macro timing needs physical testing. It does not automatically detect your fighter or facing direction.
+Use your existing **Update Controller Layouts** Desktop shortcut, restart Steam, and apply **UMK3 Arcade - Character Specials v1.2 BETA** to Mortal Kombat: Legacy Kollection only. This is an experimental offline/training profile: static and mock installer checks passed, but the Steam Input macro timing needs physical testing. It does not automatically detect your fighter or facing direction.
 
-**v1.1 change:** Kano now has Upward Cannonball on his right-pad specials wheel in both directions. Existing grip shortcuts are unchanged.
+**v1.2 change:** All listed specials have grip shortcuts. Fighters with more than four moves use tap and brief hold on shared grips; others keep instant press. Kano: R4 tap = charged Cannonball, R4 hold = Upward Cannonball, L4 tap = Knife Throw, L4 hold = Air Throw, L5 = Choke Grab, R5 = Knife Swipe. Hold about 250 ms and release promptly; prolonged holds can extend the macro inputs. Tap/hold timing needs testing on Steam Deck. All radial and finisher bindings are unchanged; v1.1 remains installed for rollback.
 
 ## Install and update with Desktop shortcuts (no typing)
 
