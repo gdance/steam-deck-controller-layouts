@@ -88,6 +88,7 @@ Kano,Special,Knife swipe,D F HP,R4,Right pad
 Kano,Special,Choke grab,D F LP,L5,Right pad
 Kano,Special,Cannonball (charge),LK@3200,R5,Right pad
 Kano,Special,Air throw (air),BL,Right pad,Right pad
+Kano,Special,Upward cannonball,F D F HK,Right pad,Right pad
 Kano,Finisher,Fatality 1 (close),{LP} F D D F,,Left pad
 Kano,Finisher,Fatality 2 (outside sweep),LP BL BL HK,,Left pad
 Kano,Finisher,Stage (close),[BL] U U B LK,,Left pad

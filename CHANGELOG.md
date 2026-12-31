@@ -1,5 +1,10 @@
 # Changelog
 
+## UMK3 Arcade v1.1 BETA
+- Added Kano’s Upward Cannonball (toward, down, toward, high kick) to both facing-direction special wheels.
+- Existing grip bindings, other fighters, finishers, icons and Warcraft II are unchanged.
+- Static checks and mock upgrade passed; gameplay timing remains unverified.
+
 ## UMK3 Arcade v1.0 BETA — experimental
 - Added a standalone game package for Mortal Kombat: Legacy Kollection (standard arcade UMK3).
 - 23 manually selected fighter profiles, mirrored directions, 95 special/utility sequences, 114 selected finishers and Mercy.

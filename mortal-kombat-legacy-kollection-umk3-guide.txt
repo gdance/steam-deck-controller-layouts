@@ -1,4 +1,4 @@
-UMK3 ARCADE — CHARACTER SPECIALS v1.0 BETA
+UMK3 ARCADE — CHARACTER SPECIALS v1.1 BETA
 For Mortal Kombat: Legacy Kollection (Steam app 3454980)
 Steam Deck / Steam Input — left-handed friendly
 Experimental; intended for offline play and training. No game files modified.
@@ -8,7 +8,7 @@ INSTALL
    Alternatively, extract this package and run bash install.sh once.
 2. Restart Steam or reboot the Deck.
 3. In Gaming Mode, open Mortal Kombat: Legacy Kollection's Controller Settings.
-   Browse Templates, choose UMK3 Arcade - Character Specials v1.0 BETA,
+   Browse Templates, choose UMK3 Arcade - Character Specials v1.1 BETA,
    then apply it. It does not replace the Warcraft template.
 4. Launch Ultimate Mortal Kombat 3 — standard arcade version — offline.
    Keep default in-game controller mapping. Check the four attacks first.
@@ -60,6 +60,16 @@ Right trackpad: also front and behind ice showers.
 With Classic Sub-Zero, L4 is Freeze, R4 Slide, L5 Ground freeze;
 R5 is unassigned.
 
+EXAMPLE: KANO (v1.1 adds Upward Cannonball)
+L4  Knife throw         R4  Knife swipe
+L5  Choke grab          R5  Cannonball (charge)
+Right trackpad: the same four moves, Air throw (air), Upward cannonball,
+Face left/right and Choose fighter. Upward cannonball is the new sixth
+special entry; select it while standing and facing the correct direction.
+Manual input: toward, down, toward, Y (high kick). No charge required.
+If knife throw and knife swipe appear swapped, click R3 to change facing.
+Version 1.0 remains available for rollback. No other moves changed.
+
 HOW TO EXECUTE A MOVE
 One grip press or a deliberate trackpad click attempts the full sequence.
 Release movement/attack/block/run controls before launching a sequence.
@@ -87,7 +97,7 @@ or ranked competitive play.
 COVERAGE AND LIMITS
 23 selectable arcade fighter profiles, including Ermac, Mileena, Classic
 Sub-Zero and Human Smoke (unlock/select them in the game first).
-95 special/utility move sequences, 114 selected finisher sequences,
+96 special/utility move sequences, 114 selected finisher sequences,
 and Mercy. Both directions are implemented. No Rain, no WaveNet-only Noob,
 no bosses, no console-only brutalities, no Shang Tsung morph wheel or
 long combo strings in this beta. Second/variant finishers or uncertain
