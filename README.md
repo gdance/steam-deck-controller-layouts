@@ -1,2 +1,46 @@
-# steam-deck-controller-layouts
-Steam Deck Steam Input layouts, versioned templates and update scripts.
+# Steam Deck Controller Layouts
+
+A collection of Steam Input templates for Steam and non-Steam games. The first layout is left-handed RTS controls for Warcraft II: Battle.net Edition.
+
+## Warcraft II: Battle.net Edition
+
+**Latest: v3.2 (experimental — awaiting physical Steam Deck testing).** Left-handed mouse, command wheels, faction-specific build/training/research menus, unit groups, menu navigation, and original pixel-style icons.
+
+- [Complete game package (ZIP)](warcraft-ii-bne.zip) — VDF template, original icons, guide, and standalone installer
+- [Controls and installation guide](warcraft-ii-bne-guide.txt)
+- [Menu preview](warcraft-ii-bne-menu-preview.png)
+- [Command inventory](warcraft-ii-bne-command-inventory.csv)
+- [Changelog](CHANGELOG.md)
+
+## Install on Steam Deck
+
+Switch to Desktop Mode, open Konsole, and run:
+
+```bash
+git clone https://github.com/gdance/steam-deck-controller-layouts.git
+cd steam-deck-controller-layouts
+bash install.sh warcraft-ii-bne
+```
+
+No sudo or SteamOS modifications required. If Git isn't available, download the repository as a ZIP from the Code menu, extract it, and run the installer from the extracted folder.
+
+Restart Steam. In Gaming Mode, select **Warcraft II BNE - Left-Handed RTS Pro v3.2** under the game's Controller Settings → Templates. The installer does not activate or publish a Steam Community Layout automatically.
+
+## Get updates
+
+Later, open Konsole and run:
+
+```bash
+cd ~/steam-deck-controller-layouts
+bash update.sh warcraft-ii-bne
+```
+
+This pulls the latest changes and installs the selected game. Choose the newer template after restarting Steam. Previous versioned templates remain available for rollback. The updater refuses to proceed with local changes or merge commits.
+
+Other games can be listed with `bash install.sh --list`. Install everything with `bash install.sh --all` or update everything with `bash update.sh --all`.
+
+## Adding layouts
+
+Each game lives in a separate `<game-slug>.zip` package at the repository root. Within the ZIP, include a matching top-level `<game-slug>/` folder, the versioned VDF, optional icons, documentation, and a game-specific `install.sh` supporting `--steam-root PATH`. Root scripts discover the packages automatically. Name template versions separately and use unique icon prefixes. Test against a mock Steam directory and on a physical Deck.
+
+This project is independent of Valve and Blizzard. All included icons are original generic fantasy artwork. No game executables, copyrighted game assets, personal configuration logs, account IDs, or credentials are included. This layout is not yet verified on physical hardware.

@@ -1,0 +1,233 @@
+WARCRAFT II: BATTLE.NET EDITION
+LEFT-HANDED RTS PRO v3.2 — COMMANDER EDITION
+
+PACKAGE
+  Steam Input VDF template: 45 action sets (44 distinct wheels; one identical main return set),
+  315 distinct radial entries,
+  166 original 512x512 transparent PNG icons, command inventory CSV,
+  visual preview, and installation script. A separate template;
+  earlier versions and game files remain unchanged.
+
+V3.2 MENU REPAIR
+  The observed v3.1 behavior suggested an off-by-one Steam action-set
+  target. All target IDs now coincide with their 1-based positions.
+  An explicit Home command on View returns to the main controller wheel
+  without sending any game key, and Menu sends F10 only.
+  Menu Navigation is now entered deliberately via the right-pad Main wheel.
+  Restart / quit / exit commands were removed as direct radial shortcuts
+  to prevent accidental game loss. They remain accessible in the game
+  menu and via explicit keyboard modifiers.
+  No previous icon files or templates are changed. Static checks passed;
+  this repair still needs a runtime test on the Deck.
+
+INSTALL ON STEAM DECK
+1. Send this ZIP to your Steam Deck from your phone (LocalSend works well).
+2. Switch to Desktop Mode. Extract the entire ZIP to a folder in Dolphin.
+3. Right-click blank space inside that folder > Open Terminal Here.
+4. Run: bash install.sh
+   No sudo, internet, Steam account ID or game-file edits required.
+   The script checks for conflicts and never replaces a different file.
+5. Restart Steam or reboot the Deck, then return to Gaming Mode.
+6. Open the Warcraft II BNE.exe shortcut > Controller icon > current layout >
+   Templates > Warcraft II BNE - Left-Handed RTS Pro v3.2 > Apply Layout.
+7. Test on a single-player map before using the layout in multiplayer.
+
+MANUAL INSTALL
+Copy warcraft2_bne_left_handed_pro_v3_2.vdf into:
+  /home/deck/.local/share/Steam/controller_base/templates/
+Copy the CONTENTS of the icons folder (166 PNGs) into a Steam controller
+icon folder if present:
+  /home/deck/.local/share/Steam/tenfoot/resource/images/library/controller/binding_icons/
+  /home/deck/.local/share/Steam/tenfoot/resource/images/library/controller_binding_icons/
+  /home/deck/.local/share/Steam/steamui/images/controller/
+Restart Steam. Steam clients use different locations. If custom artwork does
+not show, use Edit Layout and select the included PNG files individually
+through the virtual menu icon picker if your client supports custom images.
+A Steam update may remove custom icons; rerun the installer if needed.
+
+GAMEPLAY MODE — EVERYTHING WITHIN REACH
+Left trackpad   Mouse motion; press pad = left click
+Left stick      Alternative mouse movement; CLICK = Tab
+Right stick     Arrow-key scrolling; click and HOLD R3 = Alt
+L2              Left mouse button — select, box select, place building
+R2              Right mouse button — context order, follow, load units, resource
+                gathering, repair, attack or rally-type action where supported
+L1              HOLD Shift — add/remove from selection, bookmark modifier
+R1              HOLD Ctrl — assign numbered groups or keyboard shortcuts
+View            Home: reset to main RTS wheel (no Escape / game key)
+Menu            F10 (game menu only; no controller mode switching)
+Right trackpad  Contextual nested command wheels; press/release an icon
+
+GAMEPLAY TAP AND HOLD (approx. 0.45 s)
+A          Attack / Stand Ground
+B          Stop / Escape
+X          Move / Harvest or haul oil
+Y          Patrol / Repair
+L4         Recall Group 1 / Assign Group 1
+R4         Recall Group 2 / Assign Group 2
+L5         Recall Group 3 / Assign Group 3
+R5         Recall Group 4 / Assign Group 4
+Dpad Up    Recall Group 5 / Assign Group 5
+Dpad Right Recall Group 6 / Assign Group 6
+Dpad Down  Recall Group 7 / Assign Group 7
+Dpad Left  Recall Group 8 / Assign Group 8
+Groups 9 and 0 are also in the Control Groups wheel; R1 + item assigns.
+R1 + a tapped group button is an alternate way to assign any group.
+R1 (Ctrl), L1 (Shift), and R3 (Alt) work in the keyboard menus too.
+
+EXPERT UNIT SELECTION AND CONTROL GROUPS
+  SELECT A UNIT: cursor over unit; L2 (or click left pad).
+  BOX SELECT: hold L2, drag with left pad, then release (max 9 units).
+  ADD UNITS: hold L1 (Shift) while clicking another unit, using L2 or pad click.
+  REMOVE UNIT: hold L1 (Shift), then left-click the unwanted unit's portrait
+  in the selection panel. If Shift-clicking a unit on the map also deselects
+  it in your version, the same buttons work. Shift selection changes the
+  current selection; assign the group again if you wish to save those changes.
+  ISOLATE ONE UNIT: click its portrait without Shift. Click a lone selected
+  unit's portrait again to center the map on it.
+  RECALL: tap assigned number; or hold R3 (Alt) and left-click a member of
+  a remembered group. Alt+left click recalls that unit's remembered group.
+  SAVE CHANGES: hold the numbered group button or hold R1 and tap it.
+  FOLLOW: right-click a friendly unit. Transport loading, repair, gold,
+  lumber and oil orders use applicable right-click targets.
+  Double-click from the mouse: two quick L2 presses where game supports it.
+
+MENU NAVIGATION MODE — TAB FIX
+  From gameplay or title: right trackpad > Menu Navigation.
+  This changes the controller mode WITHOUT opening a game dialog.
+  Menu (three lines) always sends F10 only.
+  In any mode, click LEFT STICK for immediate Tab.
+  In Menu Navigation:
+     X or L4     Tab (next control)
+     Y or R4     Shift+Tab (previous control)
+     A           Enter (confirm)
+     B           Escape (cancel)
+     D-pad       Arrow keys
+     L5          Space
+     R5          Backspace
+     Left pad    Move cursor / click; L2 = left-click, R2 = right-click
+     L1 / R1 / R3  Shift / Ctrl / Alt
+     Right pad   Menu navigation wheel and keyboard submenu
+     View        Return to RTS mode (does not send a game key)
+  The layout sends genuine keyboard Tab and Shift+Tab. Classic Warcraft II
+  uses mouse navigation and contextual letter shortcuts; Tab toggles the
+  minimap during a match, and some screens may not implement Tab focus.
+  If it does not cycle buttons in a particular dialog, use the left pad and
+  L2, the arrow keys, or the highlighted/underlined button letter.
+  Keyboard > A–I / J–R / S–Z exposes every letter; e.g. S on the title screen.
+  This mode stays active until you choose RTS Mode or press View. It is
+  deliberately not automatically tied to game UI detection.
+  For text entry, use the Deck on-screen keyboard (Steam+X); the keyboard
+  wheel also contains letters, digits, F1–F12 and common editing keys.
+
+RADIAL MENU OPERATION
+  Touch the right pad; move toward the icon; press, release and lift.
+  Retouch the pad to see its new wheel after changing action sets.
+  Select the worker, military unit, or correct building before sending a key.
+  Most game actions send a key on press and return to Main on release.
+  Pure navigation entries send no game key. Back entries return to parent.
+  View resets the wheel in every mode without sending Escape.
+  If you need to cancel a game action, hold B in RTS mode or tap B in
+  Menu Navigation.
+  Raw Keyboard wheels retain their selected page so repeated input works;
+  press View to return immediately to RTS mode.
+  These are keyboard shortcuts, not automated action sequences. The game
+  still determines availability, prerequisites, targeting and resources.
+
+BUILD
+  Main > Build sends B: Farm, Barracks, Town/Great Hall, Lumber Mill,
+  Blacksmith, Tower. Select Farm (F), aim outline with left pad, L2 places it.
+  Wall: multiplayer-only where available. Build > Wall - click game icon
+  leaves the game build palette open and returns the Deck wheel to Main.
+  Click the actual wall button with the left pad, then place it. This avoids
+  guessing an undocumented wall hotkey.
+  Main > Advanced Build > Human/Orc sends V; choose shipyard, foundry,
+  refinery and faction buildings. Left-click to place.
+  Oil rig: select an oil tanker, Orders > Build Oil Platform, place on oil.
+
+TRAIN / SPELLS
+  Main > Train > Human Land/Air, Human Navy, Orc Land/Air or Orc Navy;
+  select the corresponding production structure before choosing its unit.
+  Main > Spells > Mage, Paladin, Ogre Mage, or Death Knight; choose spell,
+  then select its target with L2, if needed.
+  Includes all documented standard attack, move, stop, patrol, stand ground,
+  attack ground, harvest, return goods/oil, repair, demolish, unload and
+  oil platform actions. Other contextual orders use left/right mouse.
+
+RESEARCH AND UPGRADES
+  Main > Research/Upgrades > select faction and structure category.
+  HUMAN: Town Hall/Keep (Keep, Castle), Lumber Mill (arrows, Rangers,
+  scouting, longbow, marksmanship), Blacksmith (weapons, armor, ballista),
+  Church (Paladin, Healing, Exorcism), Mage Tower (Mage, spell research).
+  ORC: Great Hall/Stronghold (Stronghold, Fortress), Troll Lumber Mill
+  (axes, Berserkers, scouting, lighter axes, regeneration), Blacksmith
+  (weapons, armor, catapult), Altar (Ogre Mage, Bloodlust, Runes), Temple
+  (Death Knight, all researchable spells).
+  BOTH: Tower and Foundry (guard tower, cannon tower, ship cannon and
+  armor upgrades).
+  Select the exact building in the game first. The wheel sends the local
+  hotkey; the game checks prerequisites. Example: select Human Blacksmith
+  > Research > Human > Blacksmith > Sword Damage.
+
+MAP, GAME, MULTIPLAYER
+  Main > Map and Game:
+     Minimap mode = Tab (also directly on left stick click).
+     Bookmarks and center = F2–F4 recall, Shift+F2–F4 save, Alt+C center.
+     Game menu, Save, Load = F10–F12; no automatic menu-mode switch.
+     Chat = Enter; use Steam+X for typing.
+     Options/Sound = F5, F7, F8, F9; music/sound toggles and speed.
+     Help/Utility = F1, Ctrl+H, Ctrl+T, Space, generic Pause key, keyboard.
+     Session Navigation = Home, Menu Navigation, and F10.
+     Restart/quit removed from the wheel; open the actual game menu.
+     No automatic confirmation is sent; only use these deliberately.
+  Some older shortcuts are documented in classic editions but can differ
+  in BNE or Proton. Pause and speed +/- are supplied as keys; use the game
+  menu/F8 if not recognized. Keyboard fallback exposes all letters/digits
+  and function keys with the physical modifiers – useful for any mnemonic
+  or alternate shortcut not given its own named radial entry.
+  No cheats or gameplay automation.
+
+FIRST TEST / TROUBLESHOOTING
+  This hand-authored template was checked for parse/serialize integrity,
+  unique group and action-set IDs, valid references, reachable menus, all
+  icon files, command inventory, and all A-Z, 0-9, F1-F12 keys.
+  It has NOT been tested on a physical Steam Deck, a running Steam client,
+  or the user's copy of Warcraft II. Runtime interpretation of Steam's
+  VDF internals and exact keyboard behaviour must still be tested.
+  0. Select this new v3.2 template, then check the controller screen
+     for the red error banner. If it remains, send fresh controller.txt
+     (the old errors will still be in that file; new timestamps matter).
+  1. Verify left-pad pointer and both mouse buttons.
+  2. Click left stick and confirm it produces Tab.
+  3. Select Menu Navigation explicitly; try X (Tab), Y (Shift+Tab),
+     A (Enter), D-pad.
+     If a menu has no tab order, use mouse or its highlighted hotkey.
+  4. Press View to return to RTS mode; test Build > Farm and a structure
+     upgrade; confirm release changes the wheel and does not double-fire.
+  5. Select several units; test L1+pad click on an unwanted portrait;
+     hold L4 to save Group 1, tap to recall, R3+L2 to Alt-click.
+  If a wheel fails to change action sets, check Steam Input Edit Layout
+  > Action Sets > relevant set: menu entry's Release activator should
+  change to the named Action Set. The right pad uses Button Click.
+  If long press fires both actions, verify Regular Press is Interruptible,
+  Long Press threshold = 450 ms. Use Ctrl+number as a reliable alternate.
+  If a multi-key combo fails, use the physical modifier + raw key.
+  You can always select the older Pro v2.1 template as a fallback.
+
+ARTWORK
+  Original medieval-fantasy pixel-style images and custom letter/function
+  tiles. No copied Warcraft game assets. Earlier icon PNGs are unchanged.
+  You may replace these with artwork you have permission to use: preserve
+  matching wc2pro_*.png filenames and 512x512 size. Install manually if
+  customized; installer intentionally refuses to overwrite different files.
+
+REFERENCES FOR COMMAND AUDIT
+  Battle.net Edition manual (original):
+  https://downloads.warcraft2.online/war2/Info%20%26%20Media%20content/Documents/War2BNE_Manual_EN.pdf
+  Blizzard Human and Orc hotkeys:
+  https://classic.battle.net/war2/basic/hhk.shtml
+  https://classic.battle.net/war2/basic/ohk.shtml
+  Community classic-era keyboard/upgrade FAQ:
+  https://www.supercheats.com/pc/walkthroughs/warcraftiitidesofdarkness-walkthrough01.txt
+  Valve Steam Input Radial Menus:
+  https://partner.steamgames.com/doc/features/steam_controller/radial_menus

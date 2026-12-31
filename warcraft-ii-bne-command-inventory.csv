@@ -1,0 +1,326 @@
+Set,Wheel,Entry,Key(s),Next wheel
+0,Main Command Wheel,Build,B,Build - Basic Buildings
+0,Main Command Wheel,Advanced Build,,Advanced Build - Choose Faction
+0,Main Command Wheel,Train Units,,Train - Choose Unit Type
+0,Main Command Wheel,Spells,,Spells - Choose Caster
+0,Main Command Wheel,Orders,,Unit Orders
+0,Main Command Wheel,Control Groups,,Control Groups - Hold R1 to Assign
+0,Main Command Wheel,Map and Game,,Map and Game
+0,Main Command Wheel,Research / Upgrades,,Research and Upgrades
+0,Main Command Wheel,Menu Navigation,,Menu Navigation
+0,Main Command Wheel,Cancel,ESCAPE,
+2,Main Command Wheel (Home),Build,B,Build - Basic Buildings
+2,Main Command Wheel (Home),Advanced Build,,Advanced Build - Choose Faction
+2,Main Command Wheel (Home),Train Units,,Train - Choose Unit Type
+2,Main Command Wheel (Home),Spells,,Spells - Choose Caster
+2,Main Command Wheel (Home),Orders,,Unit Orders
+2,Main Command Wheel (Home),Control Groups,,Control Groups - Hold R1 to Assign
+2,Main Command Wheel (Home),Map and Game,,Map and Game
+2,Main Command Wheel (Home),Research / Upgrades,,Research and Upgrades
+2,Main Command Wheel (Home),Menu Navigation,,Menu Navigation
+2,Main Command Wheel (Home),Cancel,ESCAPE,
+3,Build - Basic Buildings,Farm / Pig Farm,F,Main Command Wheel (Home)
+3,Build - Basic Buildings,Barracks,B,Main Command Wheel (Home)
+3,Build - Basic Buildings,Town / Great Hall,H,Main Command Wheel (Home)
+3,Build - Basic Buildings,Lumber Mill,L,Main Command Wheel (Home)
+3,Build - Basic Buildings,Blacksmith,S,Main Command Wheel (Home)
+3,Build - Basic Buildings,Tower,T,Main Command Wheel (Home)
+3,Build - Basic Buildings,Wall - click game icon,,Main Command Wheel (Home)
+3,Build - Basic Buildings,Cancel / Back,ESCAPE,Main Command Wheel (Home)
+4,Advanced Build - Choose Faction,Human Buildings,V,Human - Advanced Buildings
+4,Advanced Build - Choose Faction,Orc Buildings,V,Orc - Advanced Buildings
+4,Advanced Build - Choose Faction,Back,,Main Command Wheel (Home)
+5,Human - Advanced Buildings,Shipyard,S,Main Command Wheel (Home)
+5,Human - Advanced Buildings,Foundry,F,Main Command Wheel (Home)
+5,Human - Advanced Buildings,Oil Refinery,R,Main Command Wheel (Home)
+5,Human - Advanced Buildings,Stables,A,Main Command Wheel (Home)
+5,Human - Advanced Buildings,Gnomish Inventor,I,Main Command Wheel (Home)
+5,Human - Advanced Buildings,Church,C,Main Command Wheel (Home)
+5,Human - Advanced Buildings,Mage Tower,M,Main Command Wheel (Home)
+5,Human - Advanced Buildings,Gryphon Aviary,G,Main Command Wheel (Home)
+5,Human - Advanced Buildings,Cancel / Back,ESCAPE,Advanced Build - Choose Faction
+6,Orc - Advanced Buildings,Shipyard,S,Main Command Wheel (Home)
+6,Orc - Advanced Buildings,Foundry,F,Main Command Wheel (Home)
+6,Orc - Advanced Buildings,Oil Refinery,R,Main Command Wheel (Home)
+6,Orc - Advanced Buildings,Ogre Mound,O,Main Command Wheel (Home)
+6,Orc - Advanced Buildings,Goblin Alchemist,A,Main Command Wheel (Home)
+6,Orc - Advanced Buildings,Dragon Roost,D,Main Command Wheel (Home)
+6,Orc - Advanced Buildings,Altar of Storms,L,Main Command Wheel (Home)
+6,Orc - Advanced Buildings,Temple of the Damned,T,Main Command Wheel (Home)
+6,Orc - Advanced Buildings,Cancel / Back,ESCAPE,Advanced Build - Choose Faction
+7,Train - Choose Unit Type,Human Land / Air,,Train - Human Land and Air
+7,Train - Choose Unit Type,Human Navy,,Train - Human Navy
+7,Train - Choose Unit Type,Orc Land / Air,,Train - Orc Land and Air
+7,Train - Choose Unit Type,Orc Navy,,Train - Orc Navy
+7,Train - Choose Unit Type,Back,,Main Command Wheel (Home)
+8,Train - Human Land and Air,Peasant,P,Main Command Wheel (Home)
+8,Train - Human Land and Air,Footman,F,Main Command Wheel (Home)
+8,Train - Human Land and Air,Archer / Ranger,A,Main Command Wheel (Home)
+8,Train - Human Land and Air,Ballista,B,Main Command Wheel (Home)
+8,Train - Human Land and Air,Knight,K,Main Command Wheel (Home)
+8,Train - Human Land and Air,Paladin,P,Main Command Wheel (Home)
+8,Train - Human Land and Air,Mage,T,Main Command Wheel (Home)
+8,Train - Human Land and Air,Gryphon,G,Main Command Wheel (Home)
+8,Train - Human Land and Air,Flying Machine,F,Main Command Wheel (Home)
+8,Train - Human Land and Air,Demolition Squad,D,Main Command Wheel (Home)
+8,Train - Human Land and Air,Back,,Train - Choose Unit Type
+9,Train - Human Navy,Oil Tanker,O,Main Command Wheel (Home)
+9,Train - Human Navy,Transport,T,Main Command Wheel (Home)
+9,Train - Human Navy,Destroyer,D,Main Command Wheel (Home)
+9,Train - Human Navy,Battleship,B,Main Command Wheel (Home)
+9,Train - Human Navy,Submarine,S,Main Command Wheel (Home)
+9,Train - Human Navy,Back,,Train - Choose Unit Type
+10,Train - Orc Land and Air,Peon,P,Main Command Wheel (Home)
+10,Train - Orc Land and Air,Grunt,G,Main Command Wheel (Home)
+10,Train - Orc Land and Air,Axe Thrower,A,Main Command Wheel (Home)
+10,Train - Orc Land and Air,Catapult,C,Main Command Wheel (Home)
+10,Train - Orc Land and Air,Ogre / Ogre Mage,O,Main Command Wheel (Home)
+10,Train - Orc Land and Air,Sapper,S,Main Command Wheel (Home)
+10,Train - Orc Land and Air,Zeppelin,Z,Main Command Wheel (Home)
+10,Train - Orc Land and Air,Death Knight,T,Main Command Wheel (Home)
+10,Train - Orc Land and Air,Dragon,D,Main Command Wheel (Home)
+10,Train - Orc Land and Air,Back,,Train - Choose Unit Type
+11,Train - Orc Navy,Oil Tanker,O,Main Command Wheel (Home)
+11,Train - Orc Navy,Transport,T,Main Command Wheel (Home)
+11,Train - Orc Navy,Destroyer,D,Main Command Wheel (Home)
+11,Train - Orc Navy,Juggernaut,J,Main Command Wheel (Home)
+11,Train - Orc Navy,Giant Turtle,G,Main Command Wheel (Home)
+11,Train - Orc Navy,Back,,Train - Choose Unit Type
+12,Spells - Choose Caster,Human Mage,,Spells - Human Mage
+12,Spells - Choose Caster,Paladin,,Spells - Paladin
+12,Spells - Choose Caster,Ogre Mage,,Spells - Ogre Mage
+12,Spells - Choose Caster,Death Knight,,Spells - Death Knight
+12,Spells - Choose Caster,Back,,Main Command Wheel (Home)
+13,Spells - Human Mage,Fireball,F,Main Command Wheel (Home)
+13,Spells - Human Mage,Slow,O,Main Command Wheel (Home)
+13,Spells - Human Mage,Flame Shield,L,Main Command Wheel (Home)
+13,Spells - Human Mage,Invisibility,I,Main Command Wheel (Home)
+13,Spells - Human Mage,Polymorph,P,Main Command Wheel (Home)
+13,Spells - Human Mage,Blizzard,B,Main Command Wheel (Home)
+13,Spells - Human Mage,Back,,Spells - Choose Caster
+14,Spells - Paladin,Holy Vision,V,Main Command Wheel (Home)
+14,Spells - Paladin,Healing,H,Main Command Wheel (Home)
+14,Spells - Paladin,Exorcism,E,Main Command Wheel (Home)
+14,Spells - Paladin,Back,,Spells - Choose Caster
+15,Spells - Ogre Mage,Bloodlust,B,Main Command Wheel (Home)
+15,Spells - Ogre Mage,Runes,R,Main Command Wheel (Home)
+15,Spells - Ogre Mage,Eye of Kilrogg,E,Main Command Wheel (Home)
+15,Spells - Ogre Mage,Back,,Spells - Choose Caster
+16,Spells - Death Knight,Death Coil,C,Main Command Wheel (Home)
+16,Spells - Death Knight,Death and Decay,D,Main Command Wheel (Home)
+16,Spells - Death Knight,Haste,H,Main Command Wheel (Home)
+16,Spells - Death Knight,Whirlwind,W,Main Command Wheel (Home)
+16,Spells - Death Knight,Unholy Armor,U,Main Command Wheel (Home)
+16,Spells - Death Knight,Raise the Dead,R,Main Command Wheel (Home)
+16,Spells - Death Knight,Back,,Spells - Choose Caster
+17,Unit Orders,Attack,A,Main Command Wheel (Home)
+17,Unit Orders,Move,M,Main Command Wheel (Home)
+17,Unit Orders,Stop,S,Main Command Wheel (Home)
+17,Unit Orders,Patrol,P,Main Command Wheel (Home)
+17,Unit Orders,Stand Ground,T,Main Command Wheel (Home)
+17,Unit Orders,Attack ground,G,Main Command Wheel (Home)
+17,Unit Orders,Harvest / Haul Oil,H,Main Command Wheel (Home)
+17,Unit Orders,Repair,R,Main Command Wheel (Home)
+17,Unit Orders,Demolish,D,Main Command Wheel (Home)
+17,Unit Orders,Unload Transport,U,Main Command Wheel (Home)
+17,Unit Orders,Build Oil Platform,B,Main Command Wheel (Home)
+17,Unit Orders,Return goods / oil,G,Main Command Wheel (Home)
+17,Unit Orders,Back,,Main Command Wheel (Home)
+18,Control Groups - Hold R1 to Assign,Group 1,1,Main Command Wheel (Home)
+18,Control Groups - Hold R1 to Assign,Group 2,2,Main Command Wheel (Home)
+18,Control Groups - Hold R1 to Assign,Group 3,3,Main Command Wheel (Home)
+18,Control Groups - Hold R1 to Assign,Group 4,4,Main Command Wheel (Home)
+18,Control Groups - Hold R1 to Assign,Group 5,5,Main Command Wheel (Home)
+18,Control Groups - Hold R1 to Assign,Group 6,6,Main Command Wheel (Home)
+18,Control Groups - Hold R1 to Assign,Group 7,7,Main Command Wheel (Home)
+18,Control Groups - Hold R1 to Assign,Group 8,8,Main Command Wheel (Home)
+18,Control Groups - Hold R1 to Assign,Group 9,9,Main Command Wheel (Home)
+18,Control Groups - Hold R1 to Assign,Group 0,0,Main Command Wheel (Home)
+18,Control Groups - Hold R1 to Assign,Back,,Main Command Wheel (Home)
+19,Map and Game,Minimap mode,TAB,Main Command Wheel (Home)
+19,Map and Game,Bookmarks and center,,Map Bookmarks
+19,Map and Game,Game Menu,F10,Main Command Wheel (Home)
+19,Map and Game,Save Game,F11,Main Command Wheel (Home)
+19,Map and Game,Load Game,F12,Main Command Wheel (Home)
+19,Map and Game,Chat,ENTER,Main Command Wheel (Home)
+19,Map and Game,Options / Sound,,Options and Sound
+19,Map and Game,Help / Utility,,Help and Game Controls
+19,Map and Game,Session Navigation,,Session Navigation
+19,Map and Game,Back,,Main Command Wheel (Home)
+20,Menu Navigation,Next / Tab,TAB,
+20,Menu Navigation,Previous / Shift Tab,LEFT_SHIFT + TAB,
+20,Menu Navigation,Confirm / Enter,ENTER,
+20,Menu Navigation,Escape,ESCAPE,
+20,Menu Navigation,Space,SPACE,
+20,Menu Navigation,Backspace,BACKSPACE,
+20,Menu Navigation,Keyboard,,Keyboard - Choose Keys
+20,Menu Navigation,RTS Mode,,Main Command Wheel (Home)
+21,Keyboard - Choose Keys,A to I,,Keyboard - A to I
+21,Keyboard - Choose Keys,J to R,,Keyboard - J to R
+21,Keyboard - Choose Keys,S to Z,,Keyboard - S to Z
+21,Keyboard - Choose Keys,Digits,,Keyboard - Numbers
+21,Keyboard - Choose Keys,Function keys,,Keyboard - Function Keys
+21,Keyboard - Choose Keys,Editing and symbols,,Keyboard - Editing and Symbols
+21,Keyboard - Choose Keys,Back,,Menu Navigation
+22,Keyboard - A to I,A,A,
+22,Keyboard - A to I,B,B,
+22,Keyboard - A to I,C,C,
+22,Keyboard - A to I,D,D,
+22,Keyboard - A to I,E,E,
+22,Keyboard - A to I,F,F,
+22,Keyboard - A to I,G,G,
+22,Keyboard - A to I,H,H,
+22,Keyboard - A to I,I,I,
+22,Keyboard - A to I,Back,,Keyboard - Choose Keys
+23,Keyboard - J to R,J,J,
+23,Keyboard - J to R,K,K,
+23,Keyboard - J to R,L,L,
+23,Keyboard - J to R,M,M,
+23,Keyboard - J to R,N,N,
+23,Keyboard - J to R,O,O,
+23,Keyboard - J to R,P,P,
+23,Keyboard - J to R,Q,Q,
+23,Keyboard - J to R,R,R,
+23,Keyboard - J to R,Back,,Keyboard - Choose Keys
+24,Keyboard - S to Z,S,S,
+24,Keyboard - S to Z,T,T,
+24,Keyboard - S to Z,U,U,
+24,Keyboard - S to Z,V,V,
+24,Keyboard - S to Z,W,W,
+24,Keyboard - S to Z,X,X,
+24,Keyboard - S to Z,Y,Y,
+24,Keyboard - S to Z,Z,Z,
+24,Keyboard - S to Z,Back,,Keyboard - Choose Keys
+25,Keyboard - Numbers,0,0,
+25,Keyboard - Numbers,1,1,
+25,Keyboard - Numbers,2,2,
+25,Keyboard - Numbers,3,3,
+25,Keyboard - Numbers,4,4,
+25,Keyboard - Numbers,5,5,
+25,Keyboard - Numbers,6,6,
+25,Keyboard - Numbers,7,7,
+25,Keyboard - Numbers,8,8,
+25,Keyboard - Numbers,9,9,
+25,Keyboard - Numbers,Back,,Keyboard - Choose Keys
+26,Keyboard - Function Keys,F1,F1,
+26,Keyboard - Function Keys,F2,F2,
+26,Keyboard - Function Keys,F3,F3,
+26,Keyboard - Function Keys,F4,F4,
+26,Keyboard - Function Keys,F5,F5,
+26,Keyboard - Function Keys,F6,F6,
+26,Keyboard - Function Keys,F7,F7,
+26,Keyboard - Function Keys,F8,F8,
+26,Keyboard - Function Keys,F9,F9,
+26,Keyboard - Function Keys,F10,F10,
+26,Keyboard - Function Keys,F11,F11,
+26,Keyboard - Function Keys,F12,F12,
+26,Keyboard - Function Keys,Back,,Keyboard - Choose Keys
+27,Keyboard - Editing and Symbols,Home,HOME,
+27,Keyboard - Editing and Symbols,End,END,
+27,Keyboard - Editing and Symbols,Page Up,PAGE_UP,
+27,Keyboard - Editing and Symbols,Page Down,PAGE_DOWN,
+27,Keyboard - Editing and Symbols,Delete,DELETE,
+27,Keyboard - Editing and Symbols,Insert,INSERT,
+27,Keyboard - Editing and Symbols,Pause / Break,BREAK,
+27,Keyboard - Editing and Symbols,Minus,DASH,
+27,Keyboard - Editing and Symbols,Plus,LEFT_SHIFT + EQUALS,
+27,Keyboard - Editing and Symbols,Back,,Keyboard - Choose Keys
+28,Research and Upgrades,Human research,,Human - Research Buildings
+28,Research and Upgrades,Orc research,,Orc - Research Buildings
+28,Research and Upgrades,Towers and Foundry,,Shared - Tower and Foundry
+28,Research and Upgrades,Back,,Main Command Wheel (Home)
+29,Human - Research Buildings,Town Hall / Keep,,Human - Hall Upgrades
+29,Human - Research Buildings,Lumber Mill,,Human - Lumber Mill
+29,Human - Research Buildings,Blacksmith,,Human - Blacksmith
+29,Human - Research Buildings,Church,,Human - Church
+29,Human - Research Buildings,Mage Tower,,Human - Mage Tower
+29,Human - Research Buildings,Back,,Research and Upgrades
+30,Orc - Research Buildings,Great Hall / Stronghold,,Orc - Hall Upgrades
+30,Orc - Research Buildings,Troll Lumber Mill,,Orc - Troll Lumber Mill
+30,Orc - Research Buildings,Blacksmith,,Orc - Blacksmith
+30,Orc - Research Buildings,Altar of Storms,,Orc - Altar of Storms
+30,Orc - Research Buildings,Temple of the Damned,,Orc - Temple of the Damned
+30,Orc - Research Buildings,Back,,Research and Upgrades
+31,Human - Hall Upgrades,Upgrade to Keep,K,Main Command Wheel (Home)
+31,Human - Hall Upgrades,Upgrade to Castle,C,Main Command Wheel (Home)
+31,Human - Hall Upgrades,Back,,Human - Research Buildings
+32,Human - Lumber Mill,Arrow damage,U,Main Command Wheel (Home)
+32,Human - Lumber Mill,Ranger training,R,Main Command Wheel (Home)
+32,Human - Lumber Mill,Scouting,S,Main Command Wheel (Home)
+32,Human - Lumber Mill,Longbow range,L,Main Command Wheel (Home)
+32,Human - Lumber Mill,Marksmanship,M,Main Command Wheel (Home)
+32,Human - Lumber Mill,Back,,Human - Research Buildings
+33,Human - Blacksmith,Sword damage,W,Main Command Wheel (Home)
+33,Human - Blacksmith,Shield armor,U,Main Command Wheel (Home)
+33,Human - Blacksmith,Ballista damage,B,Main Command Wheel (Home)
+33,Human - Blacksmith,Back,,Human - Research Buildings
+34,Human - Church,Paladin upgrade,P,Main Command Wheel (Home)
+34,Human - Church,Research Healing,H,Main Command Wheel (Home)
+34,Human - Church,Research Exorcism,E,Main Command Wheel (Home)
+34,Human - Church,Back,,Human - Research Buildings
+35,Human - Mage Tower,Train Mage,T,Main Command Wheel (Home)
+35,Human - Mage Tower,Research Slow,O,Main Command Wheel (Home)
+35,Human - Mage Tower,Research Flame Shield,L,Main Command Wheel (Home)
+35,Human - Mage Tower,Research Invisibility,I,Main Command Wheel (Home)
+35,Human - Mage Tower,Research Polymorph,P,Main Command Wheel (Home)
+35,Human - Mage Tower,Research Blizzard,B,Main Command Wheel (Home)
+35,Human - Mage Tower,Back,,Human - Research Buildings
+36,Orc - Hall Upgrades,Upgrade to Stronghold,S,Main Command Wheel (Home)
+36,Orc - Hall Upgrades,Upgrade to Fortress,F,Main Command Wheel (Home)
+36,Orc - Hall Upgrades,Back,,Orc - Research Buildings
+37,Orc - Troll Lumber Mill,Throwing axe damage,U,Main Command Wheel (Home)
+37,Orc - Troll Lumber Mill,Berserker training,B,Main Command Wheel (Home)
+37,Orc - Troll Lumber Mill,Scouting,S,Main Command Wheel (Home)
+37,Orc - Troll Lumber Mill,Lighter axes,A,Main Command Wheel (Home)
+37,Orc - Troll Lumber Mill,Regeneration,R,Main Command Wheel (Home)
+37,Orc - Troll Lumber Mill,Back,,Orc - Research Buildings
+38,Orc - Blacksmith,Weapon damage,W,Main Command Wheel (Home)
+38,Orc - Blacksmith,Shield armor,H,Main Command Wheel (Home)
+38,Orc - Blacksmith,Catapult damage,C,Main Command Wheel (Home)
+38,Orc - Blacksmith,Back,,Orc - Research Buildings
+39,Orc - Altar of Storms,Ogre Mage upgrade,M,Main Command Wheel (Home)
+39,Orc - Altar of Storms,Research Bloodlust,B,Main Command Wheel (Home)
+39,Orc - Altar of Storms,Research Runes,R,Main Command Wheel (Home)
+39,Orc - Altar of Storms,Back,,Orc - Research Buildings
+40,Orc - Temple of the Damned,Train Death Knight,T,Main Command Wheel (Home)
+40,Orc - Temple of the Damned,Research Haste,H,Main Command Wheel (Home)
+40,Orc - Temple of the Damned,Research Raise Dead,R,Main Command Wheel (Home)
+40,Orc - Temple of the Damned,Research Whirlwind,W,Main Command Wheel (Home)
+40,Orc - Temple of the Damned,Research Unholy Armor,U,Main Command Wheel (Home)
+40,Orc - Temple of the Damned,Research Death and Decay,D,Main Command Wheel (Home)
+40,Orc - Temple of the Damned,Back,,Orc - Research Buildings
+41,Shared - Tower and Foundry,Upgrade to Guard Tower,G,Main Command Wheel (Home)
+41,Shared - Tower and Foundry,Upgrade to Cannon Tower,C,Main Command Wheel (Home)
+41,Shared - Tower and Foundry,Ship cannon damage,C,Main Command Wheel (Home)
+41,Shared - Tower and Foundry,Ship armor,A,Main Command Wheel (Home)
+41,Shared - Tower and Foundry,Back,,Research and Upgrades
+42,Map Bookmarks,Recall map 1,F2,Main Command Wheel (Home)
+42,Map Bookmarks,Recall map 2,F3,Main Command Wheel (Home)
+42,Map Bookmarks,Recall map 3,F4,Main Command Wheel (Home)
+42,Map Bookmarks,Save map 1,LEFT_SHIFT + F2,Main Command Wheel (Home)
+42,Map Bookmarks,Save map 2,LEFT_SHIFT + F3,Main Command Wheel (Home)
+42,Map Bookmarks,Save map 3,LEFT_SHIFT + F4,Main Command Wheel (Home)
+42,Map Bookmarks,Center selected unit,LEFT_ALT + C,Main Command Wheel (Home)
+42,Map Bookmarks,Back,,Map and Game
+43,Options and Sound,Options,F5,Main Command Wheel (Home)
+43,Options and Sound,Sound options,F7,Main Command Wheel (Home)
+43,Options and Sound,Game speed,F8,Main Command Wheel (Home)
+43,Options and Sound,Preferences,F9,Main Command Wheel (Home)
+43,Options and Sound,Toggle music,LEFT_ALT + M,Main Command Wheel (Home)
+43,Options and Sound,Toggle sound FX,LEFT_ALT + S,Main Command Wheel (Home)
+43,Options and Sound,Music options,LEFT_CONTROL + M,Main Command Wheel (Home)
+43,Options and Sound,Sound FX options,LEFT_CONTROL + S,Main Command Wheel (Home)
+43,Options and Sound,Speed up,LEFT_SHIFT + EQUALS,Main Command Wheel (Home)
+43,Options and Sound,Slow down,DASH,Main Command Wheel (Home)
+43,Options and Sound,Back,,Map and Game
+44,Help and Game Controls,Help,F1,Main Command Wheel (Home)
+44,Help and Game Controls,Keystroke help,LEFT_CONTROL + H,Main Command Wheel (Home)
+44,Help and Game Controls,Tips,LEFT_CONTROL + T,Main Command Wheel (Home)
+44,Help and Game Controls,Skip intro,SPACE,Main Command Wheel (Home)
+44,Help and Game Controls,Pause key,BREAK,Main Command Wheel (Home)
+44,Help and Game Controls,Keyboard fallback,,Keyboard - Choose Keys
+44,Help and Game Controls,Back,,Map and Game
+45,Session Navigation,Home,,Main Command Wheel (Home)
+45,Session Navigation,Menu Navigation,,Menu Navigation
+45,Session Navigation,Game Menu,F10,
+45,Session Navigation,Back,,Map and Game
