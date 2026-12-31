@@ -12,6 +12,17 @@ A collection of Steam Input templates for Steam and non-Steam games. The first l
 - [Command inventory](warcraft-ii-bne-command-inventory.csv)
 - [Changelog](CHANGELOG.md)
 
+## Install and update with Desktop shortcuts (no typing)
+
+[**Download Steam-Deck-Desktop-Shortcuts.zip**](Steam-Deck-Desktop-Shortcuts.zip) from this repository (open the file, then choose Download raw file).
+
+1. In Steam Deck Desktop Mode, open Downloads in Dolphin and extract the entire ZIP.
+2. Open the extracted folder and double-click **Setup Controller Shortcuts**. If KDE asks, choose Run/Trust for the copy you downloaded from your own repository. If it is marked non-executable, right-click it, open Properties → Permissions, enable Is executable, then try again.
+3. When setup finishes, close the Konsole window and return to the Desktop. Double-click **Install Controller Layouts** to download and install every current game package.
+4. Later, double-click **Update Controller Layouts** whenever an update or new game is published.
+
+The shortcuts run only when clicked, display the results in Konsole, and preserve previous versioned Steam templates. They require Git and unzip, no sudo. Restart Steam after installation and select the latest template. The ZIP includes its readable Bash source; setup itself does not contact the network.
+
 ## Install on Steam Deck
 
 Switch to Desktop Mode, open Konsole, and run:

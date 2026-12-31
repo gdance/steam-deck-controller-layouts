@@ -7,7 +7,7 @@ shopt -s nullglob
 list_games() {
   for archive in "$root"/*.zip; do
     name="${archive##*/}"; name="${name%.zip}"
-    [[ "$name" =~ ^[a-z0-9][a-z0-9-]*$ ]] && printf '%s\n' "$name"
+    if [[ "$name" =~ ^[a-z0-9][a-z0-9-]*$ ]]; then printf '%s\n' "$name"; fi
   done
 }
 if [[ "$arg" == "--list" ]]; then list_games; exit 0; fi

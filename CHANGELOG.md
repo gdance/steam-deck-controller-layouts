@@ -1,5 +1,10 @@
 # Changelog
 
+## Desktop shortcuts
+- Added a one-time Desktop Mode setup archive with Install and Update launchers.
+- Install downloads the repository when needed; Update pulls the latest versions and installs all games.
+- Local launcher and installation checks passed; physical Steam Deck testing remains outstanding.
+
 ## Warcraft II BNE v3.2 — experimental
 - Reindexed action-set transitions to match the intended menu positions.
 - View returns to the main controller wheel without issuing Escape.
