@@ -35,6 +35,8 @@ Use your existing **Update Controller Layouts** Desktop shortcut, restart Steam,
 3. When setup finishes, close the Konsole window and return to the Desktop. Double-click **Install Controller Layouts** to download and install every current game package.
 4. Later, double-click **Update Controller Layouts** whenever an update or new game is published.
 
+**Already using the shortcuts?** Run **Update Controller Layouts** once more. It refreshes your existing managed shortcuts automatically. This first run may still show old Steam overlay `wrong ELF class` warnings. Later shortcut launches drop the inherited preload environment for the updater only; the scripts also remove Steam's overlay library during manual runs. Real Git, ZIP and installer errors remain visible. Steam itself and gameplay overlays are not changed.
+
 The shortcuts run only when clicked, display the results in Konsole, and preserve previous versioned Steam templates. They require Git and unzip, no sudo. Restart Steam after installation and select the latest template. The ZIP includes its readable Bash source; setup itself does not contact the network.
 
 ## Install on Steam Deck

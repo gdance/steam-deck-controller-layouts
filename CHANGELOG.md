@@ -1,5 +1,11 @@
 # Changelog
 
+## Quieter desktop updater
+- Desktop shortcuts launch the updater without inherited LD_PRELOAD entries, preventing repeated Steam overlay wrong-ELF-class warnings.
+- Installer scripts remove only the Steam overlay library from their inherited preloads. Genuine Git, ZIP and installation errors are still displayed.
+- A successful all-games install from the standard Desktop checkout refreshes only existing managed shortcuts; no extra setup or typing is needed.
+- Previous templates and game packages remain unchanged. Physical Steam Deck verification pending.
+
 ## UMK3 Arcade v1.1 BETA
 - Added Kano’s Upward Cannonball (toward, down, toward, high kick) to both facing-direction special wheels.
 - Existing grip bindings, other fighters, finishers, icons and Warcraft II are unchanged.
