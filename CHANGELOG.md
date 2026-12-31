@@ -1,5 +1,13 @@
 # Changelog
 
+## UMK3 Arcade v1.0 BETA — experimental
+- Added a standalone game package for Mortal Kombat: Legacy Kollection (standard arcade UMK3).
+- 23 manually selected fighter profiles, mirrored directions, 95 special/utility sequences, 114 selected finishers and Mercy.
+- Normal gamepad controls; four back-grip shortcuts, right-pad specials, left-pad finishers, R3 facing switch.
+- Original typographic icons, installer, source generator and move inventory.
+- Structural and simulated-install checks passed; Steam client parsing and gameplay macro timing unverified. Offline training only.
+- Warcraft II and update scripts unchanged.
+
 ## Warcraft II BNE v3.3 — experimental
 - R1 now holds Shift to add or remove units while clicking with the left hand.
 - L1 now holds Ctrl for control groups; tap/hold group shortcuts are unchanged.

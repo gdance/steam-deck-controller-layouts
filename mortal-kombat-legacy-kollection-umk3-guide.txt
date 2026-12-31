@@ -1,0 +1,122 @@
+UMK3 ARCADE — CHARACTER SPECIALS v1.0 BETA
+For Mortal Kombat: Legacy Kollection (Steam app 3454980)
+Steam Deck / Steam Input — left-handed friendly
+Experimental; intended for offline play and training. No game files modified.
+
+INSTALL
+1. Use your existing Update Controller Layouts shortcut in Desktop Mode.
+   Alternatively, extract this package and run bash install.sh once.
+2. Restart Steam or reboot the Deck.
+3. In Gaming Mode, open Mortal Kombat: Legacy Kollection's Controller Settings.
+   Browse Templates, choose UMK3 Arcade - Character Specials v1.0 BETA,
+   then apply it. It does not replace the Warcraft template.
+4. Launch Ultimate Mortal Kombat 3 — standard arcade version — offline.
+   Keep default in-game controller mapping. Check the four attacks first.
+5. Steam Input must be enabled. Leave virtual gamepad as the input type.
+
+BUTTONS (all action sets)
+D-pad / left stick     Move, crouch, jump
+X                      High punch
+A                      Low punch
+Y                      High kick
+B                      Low kick
+L1 / L2                Run
+R1 / R2                Block
+Menu (three lines)     Start / normal game menu
+View (two squares)     Select / normal game function
+Right trackpad         Character picker or current fighter's special moves
+Left trackpad          Finishers + Mercy (only after choosing fighter)
+R3 (right stick click) Switch facing in a fighter profile
+L4 / R4 / L5 / R5      First four listed special moves (if available)
+All buttons retain normal gamepad inputs during character selection.
+Unused grip buttons have no function.
+
+HOW TO SELECT A CHARACTER
+Select the character normally in the game, then touch the RIGHT trackpad.
+Click a category, release, then click your character. The layout does not
+choose a character in the actual game or unlock any hidden characters.
+By default the new profile assumes the fighter is on the LEFT of the screen
+and facing RIGHT. If you are on the right side, click R3 once so the profile
+says "facing LEFT." Switch again whenever your fighter crosses the opponent.
+R3 only changes the controller's direction mapping; it does not attack.
+The right pad's last two entries also allow swapping facing or returning
+to the character picker. All standard movement/attacks and game menus keep
+working even while a selection wheel is open; neither Menu nor View changes
+the action set. Tap-and-click to activate a radial wedge, then lift off.
+A new character selection always starts facing right. If you are uncertain,
+select Choose fighter and reselect your actual fighter to reset.
+
+EXAMPLE: SCORPION
+L4  Spear                R4  Teleport punch
+L5  Air throw (only while both are airborne and nearby)
+R5  Unassigned
+Right trackpad: all three, Face left/right and Choose fighter.
+Left trackpad: fatalities/other finishers and Mercy where applicable.
+
+EXAMPLE: UNMASKED SUB-ZERO
+L4  Freeze              R4  Slide
+L5  Ice clone           R5  Ice shower
+Right trackpad: also front and behind ice showers.
+With Classic Sub-Zero, L4 is Freeze, R4 Slide, L5 Ground freeze;
+R5 is unassigned.
+
+HOW TO EXECUTE A MOVE
+One grip press or a deliberate trackpad click attempts the full sequence.
+Release movement/attack/block/run controls before launching a sequence.
+Do not spam buttons: wait for the sequence and animation to finish.
+The charge moves (Mileena's sai, Kano's cannonball, Liu Kang's bicycle,
+Jax's ground pound) take a few seconds. Hold-modifier combinations are
+experimental. Aerial moves need you to jump first. Cyrax's air throw setup
+requires manual low punch when Cyrax reaches the airborne opponent; Jax's
+quad slam needs a successful throw first. Air throw needs correct range.
+If a move fails, try normal controls, check facing and default mapping.
+
+FINISHERS
+When FINISH HIM/HER appears, move to the correct distance before using the
+LEFT trackpad. Click the labeled finisher; no extra game-menu changes.
+Close = touching; sweep = just in sweep range; outside sweep = a little
+farther; half = about half the screen; far/full = far apart.
+Stage finishers require a supported stage. Babalities and friendships
+normally require no block in the final round. Mercy requires the third
+round, outside sweep; Animality requires Mercy followed by another win.
+Finisher timing includes experimental block/hold steps. Not all character
+finishers are included, particularly disputed recipe variants. This is not
+an automatic match-state detector. Do not use automated moves in online
+or ranked competitive play.
+
+COVERAGE AND LIMITS
+23 selectable arcade fighter profiles, including Ermac, Mileena, Classic
+Sub-Zero and Human Smoke (unlock/select them in the game first).
+95 special/utility move sequences, 114 selected finisher sequences,
+and Mercy. Both directions are implemented. No Rain, no WaveNet-only Noob,
+no bosses, no console-only brutalities, no Shang Tsung morph wheel or
+long combo strings in this beta. Second/variant finishers or uncertain
+moves omitted when references disagreed. Moves.json and MOVE INVENTORY.csv
+list exactly what is included, not a claim of every move.
+Notation: F toward opponent, B away, D down, U up, HP/LP punches,
+HK/LK kicks, BL block, RN run; plus = simultaneous; @ = charge milliseconds;
+{...} hold through sequence, [...] hold then release before final button;
+! means no trailing button. Macros use 100ms step spacing, 55ms output
+pulses and timed holds; timing and controller parsing need Deck testing.
+
+FIRST TEST (please test before relying on the whole layout)
+1. In Training mode, choose Scorpion normally. Right pad -> Ninjas and allies
+   -> Scorpion. With opponent to the right, release all controls, tap L4.
+   Expected: spear. Tap R4. Expected: teleport. Observe if inputs are
+   out of order, absent or repeat. Face left via R3 and repeat.
+2. Choose Sub-Zero (unmasked) in the game and on the right wheel.
+   L4 should freeze; R4 should slide.
+3. Confirm X/A/Y/B are HP/LP/HK/LK and L1/R1 are Run/Block in your game.
+   If any differ, tell us the actual mapping or send a controls screenshot.
+4. If the game reports any Steam layout errors, or moves are wrong, return
+   to the standard Gamepad template and report what happens. You can always
+   pick a previous or standard layout in the Controller Settings screen.
+
+VERIFICATION
+The VDF has been generated, parsed back, checked for unique group IDs,
+valid preset targets, controller inputs, mirrored directions, key timing,
+and installed into a mock Steam directory. It has NOT been loaded into
+Steam Input or tested in a physical copy of Legacy Kollection. Delayed
+Start Press macros, hold moves, wheel labels and action set changes are
+experimental. The installer does not modify game files, activate the
+template, or publish it to Steam Community.

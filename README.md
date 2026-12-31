@@ -1,6 +1,6 @@
 # Steam Deck Controller Layouts
 
-A collection of Steam Input templates for Steam and non-Steam games. The first layout is left-handed RTS controls for Warcraft II: Battle.net Edition.
+A collection of Steam Input templates for Steam and non-Steam games. Includes left-handed RTS controls for Warcraft II: Battle.net Edition and experimental character-special controls for arcade UMK3.
 
 ## Warcraft II: Battle.net Edition
 
@@ -13,6 +13,16 @@ A collection of Steam Input templates for Steam and non-Steam games. The first l
 - [Menu preview](warcraft-ii-bne-menu-preview.png)
 - [Command inventory](warcraft-ii-bne-command-inventory.csv)
 - [Changelog](CHANGELOG.md)
+
+## Mortal Kombat: Legacy Kollection — Ultimate Mortal Kombat 3
+
+**Latest: v1.0 BETA, standard arcade version only.** Character picker with 23 fighter profiles, both facing directions, 95 special/utility inputs, 114 selected finishers, and Mercy. Standard gamepad inputs are retained; right trackpad = character/specials wheel, left trackpad = finishers, grip buttons = four quick specials, R3 = swap facing.
+
+- [Complete game package (ZIP)](mortal-kombat-legacy-kollection-umk3.zip)
+- [Controls and installation guide](mortal-kombat-legacy-kollection-umk3-guide.txt)
+- [Move inventory](mortal-kombat-legacy-kollection-umk3-move-inventory.csv)
+
+Use your existing **Update Controller Layouts** Desktop shortcut, restart Steam, and apply **UMK3 Arcade - Character Specials v1.0 BETA** to Mortal Kombat: Legacy Kollection only. This is an experimental offline/training profile: static and mock installer checks passed, but the Steam Input macro timing needs physical testing. It does not automatically detect your fighter or facing direction.
 
 ## Install and update with Desktop shortcuts (no typing)
 
@@ -56,4 +66,4 @@ Other games can be listed with `bash install.sh --list`. Install everything with
 
 Each game lives in a separate `<game-slug>.zip` package at the repository root. Within the ZIP, include a matching top-level `<game-slug>/` folder, the versioned VDF, optional icons, documentation, and a game-specific `install.sh` supporting `--steam-root PATH`. Root scripts discover the packages automatically. Name template versions separately and use unique icon prefixes. Test against a mock Steam directory and on a physical Deck.
 
-This project is independent of Valve and Blizzard. All included icons are original generic fantasy artwork. No game executables, copyrighted game assets, personal configuration logs, account IDs, or credentials are included. Version 3.2 was installed and used on a physical Steam Deck; v3.3 still needs gameplay verification.
+This project is independent of Valve, Blizzard, and the Mortal Kombat rights holders. All included icons are original generic fantasy artwork or typographic badges. No game executables, copyrighted game assets, personal configuration logs, account IDs, or credentials are included. Version 3.2 was installed and used on a physical Steam Deck; v3.3 still needs gameplay verification.
