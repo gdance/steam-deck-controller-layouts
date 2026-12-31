@@ -1,5 +1,5 @@
 WARCRAFT II: BATTLE.NET EDITION
-LEFT-HANDED RTS PRO v3.2 — COMMANDER EDITION
+LEFT-HANDED RTS PRO v3.3 — COMMANDER EDITION
 
 PACKAGE
   Steam Input VDF template: 45 action sets (44 distinct wheels; one identical main return set),
@@ -8,17 +8,17 @@ PACKAGE
   visual preview, and installation script. A separate template;
   earlier versions and game files remain unchanged.
 
-V3.2 MENU REPAIR
-  The observed v3.1 behavior suggested an off-by-one Steam action-set
-  target. All target IDs now coincide with their 1-based positions.
-  An explicit Home command on View returns to the main controller wheel
-  without sending any game key, and Menu sends F10 only.
-  Menu Navigation is now entered deliberately via the right-pad Main wheel.
-  Restart / quit / exit commands were removed as direct radial shortcuts
-  to prevent accidental game loss. They remain accessible in the game
-  menu and via explicit keyboard modifiers.
-  No previous icon files or templates are changed. Static checks passed;
-  this repair still needs a runtime test on the Deck.
+V3.3 ERGONOMICS UPDATE
+  R1 now holds Shift for adding and removing units, allowing your right
+  hand to modify selection while your left hand clicks. L1 now holds Ctrl
+  for assigning control groups. Long-press group assignment is unchanged.
+  This swap applies in all 45 action sets, including keyboard menus.
+  Both shoulder bindings remain momentary, not toggles. If selection
+  unexpectedly accumulates, press and fully release R1. This is a
+  workaround, not a confirmed fix for the previously observed stuck Shift.
+  The v3.2 View Home, F10-only Menu, nested wheels and quit/restart safety
+  changes are preserved. Previous versions and icon files are unchanged.
+  v3.3 has passed static and mock-install tests, not physical gameplay tests.
 
 INSTALL ON STEAM DECK
 1. Send this ZIP to your Steam Deck from your phone (LocalSend works well).
@@ -29,11 +29,11 @@ INSTALL ON STEAM DECK
    The script checks for conflicts and never replaces a different file.
 5. Restart Steam or reboot the Deck, then return to Gaming Mode.
 6. Open the Warcraft II BNE.exe shortcut > Controller icon > current layout >
-   Templates > Warcraft II BNE - Left-Handed RTS Pro v3.2 > Apply Layout.
+   Templates > Warcraft II BNE - Left-Handed RTS Pro v3.3 > Apply Layout.
 7. Test on a single-player map before using the layout in multiplayer.
 
 MANUAL INSTALL
-Copy warcraft2_bne_left_handed_pro_v3_2.vdf into:
+Copy warcraft2_bne_left_handed_pro_v3_3.vdf into:
   /home/deck/.local/share/Steam/controller_base/templates/
 Copy the CONTENTS of the icons folder (166 PNGs) into a Steam controller
 icon folder if present:
@@ -52,8 +52,8 @@ Right stick     Arrow-key scrolling; click and HOLD R3 = Alt
 L2              Left mouse button — select, box select, place building
 R2              Right mouse button — context order, follow, load units, resource
                 gathering, repair, attack or rally-type action where supported
-L1              HOLD Shift — add/remove from selection, bookmark modifier
-R1              HOLD Ctrl — assign numbered groups or keyboard shortcuts
+L1              HOLD Ctrl — assign numbered groups or keyboard shortcuts
+R1              HOLD Shift — add/remove from selection, bookmark modifier
 View            Home: reset to main RTS wheel (no Escape / game key)
 Menu            F10 (game menu only; no controller mode switching)
 Right trackpad  Contextual nested command wheels; press/release an icon
@@ -71,15 +71,15 @@ Dpad Up    Recall Group 5 / Assign Group 5
 Dpad Right Recall Group 6 / Assign Group 6
 Dpad Down  Recall Group 7 / Assign Group 7
 Dpad Left  Recall Group 8 / Assign Group 8
-Groups 9 and 0 are also in the Control Groups wheel; R1 + item assigns.
-R1 + a tapped group button is an alternate way to assign any group.
-R1 (Ctrl), L1 (Shift), and R3 (Alt) work in the keyboard menus too.
+Groups 9 and 0 are also in the Control Groups wheel; L1 + item assigns.
+L1 + a tapped group button is an alternate way to assign any group.
+L1 (Ctrl), R1 (Shift), and R3 (Alt) work in the keyboard menus too.
 
 EXPERT UNIT SELECTION AND CONTROL GROUPS
   SELECT A UNIT: cursor over unit; L2 (or click left pad).
   BOX SELECT: hold L2, drag with left pad, then release (max 9 units).
-  ADD UNITS: hold L1 (Shift) while clicking another unit, using L2 or pad click.
-  REMOVE UNIT: hold L1 (Shift), then left-click the unwanted unit's portrait
+  ADD UNITS: hold R1 (Shift) while clicking another unit, using L2 or pad click.
+  REMOVE UNIT: hold R1 (Shift), then left-click the unwanted unit's portrait
   in the selection panel. If Shift-clicking a unit on the map also deselects
   it in your version, the same buttons work. Shift selection changes the
   current selection; assign the group again if you wish to save those changes.
@@ -87,7 +87,7 @@ EXPERT UNIT SELECTION AND CONTROL GROUPS
   unit's portrait again to center the map on it.
   RECALL: tap assigned number; or hold R3 (Alt) and left-click a member of
   a remembered group. Alt+left click recalls that unit's remembered group.
-  SAVE CHANGES: hold the numbered group button or hold R1 and tap it.
+  SAVE CHANGES: hold the numbered group button or hold L1 and tap it.
   FOLLOW: right-click a friendly unit. Transport loading, repair, gold,
   lumber and oil orders use applicable right-click targets.
   Double-click from the mouse: two quick L2 presses where game supports it.
@@ -106,7 +106,7 @@ MENU NAVIGATION MODE — TAB FIX
      L5          Space
      R5          Backspace
      Left pad    Move cursor / click; L2 = left-click, R2 = right-click
-     L1 / R1 / R3  Shift / Ctrl / Alt
+     L1 / R1 / R3  Ctrl / Shift / Alt
      Right pad   Menu navigation wheel and keyboard submenu
      View        Return to RTS mode (does not send a game key)
   The layout sends genuine keyboard Tab and Shift+Tab. Classic Warcraft II
@@ -191,10 +191,10 @@ FIRST TEST / TROUBLESHOOTING
   This hand-authored template was checked for parse/serialize integrity,
   unique group and action-set IDs, valid references, reachable menus, all
   icon files, command inventory, and all A-Z, 0-9, F1-F12 keys.
-  It has NOT been tested on a physical Steam Deck, a running Steam client,
-  or the user's copy of Warcraft II. Runtime interpretation of Steam's
-  VDF internals and exact keyboard behaviour must still be tested.
-  0. Select this new v3.2 template, then check the controller screen
+  v3.2 was installed and used on a physical Deck. v3.3 is a new template;
+  its changed shoulder buttons and command-wheel transitions still need
+  verification in the user's copy of Warcraft II.
+  0. Select this new v3.3 template, then check the controller screen
      for the red error banner. If it remains, send fresh controller.txt
      (the old errors will still be in that file; new timestamps matter).
   1. Verify left-pad pointer and both mouse buttons.
@@ -204,7 +204,7 @@ FIRST TEST / TROUBLESHOOTING
      If a menu has no tab order, use mouse or its highlighted hotkey.
   4. Press View to return to RTS mode; test Build > Farm and a structure
      upgrade; confirm release changes the wheel and does not double-fire.
-  5. Select several units; test L1+pad click on an unwanted portrait;
+  5. Select several units; test R1+L2 or R1+pad click on an unwanted portrait;
      hold L4 to save Group 1, tap to recall, R3+L2 to Alt-click.
   If a wheel fails to change action sets, check Steam Input Edit Layout
   > Action Sets > relevant set: menu entry's Release activator should

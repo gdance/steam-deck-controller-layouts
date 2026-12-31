@@ -4,7 +4,7 @@ Set,Wheel,Entry,Key(s),Next wheel
 0,Main Command Wheel,Train Units,,Train - Choose Unit Type
 0,Main Command Wheel,Spells,,Spells - Choose Caster
 0,Main Command Wheel,Orders,,Unit Orders
-0,Main Command Wheel,Control Groups,,Control Groups - Hold R1 to Assign
+0,Main Command Wheel,Control Groups,,Control Groups - Hold L1 to Assign
 0,Main Command Wheel,Map and Game,,Map and Game
 0,Main Command Wheel,Research / Upgrades,,Research and Upgrades
 0,Main Command Wheel,Menu Navigation,,Menu Navigation
@@ -14,7 +14,7 @@ Set,Wheel,Entry,Key(s),Next wheel
 2,Main Command Wheel (Home),Train Units,,Train - Choose Unit Type
 2,Main Command Wheel (Home),Spells,,Spells - Choose Caster
 2,Main Command Wheel (Home),Orders,,Unit Orders
-2,Main Command Wheel (Home),Control Groups,,Control Groups - Hold R1 to Assign
+2,Main Command Wheel (Home),Control Groups,,Control Groups - Hold L1 to Assign
 2,Main Command Wheel (Home),Map and Game,,Map and Game
 2,Main Command Wheel (Home),Research / Upgrades,,Research and Upgrades
 2,Main Command Wheel (Home),Menu Navigation,,Menu Navigation
@@ -126,17 +126,17 @@ Set,Wheel,Entry,Key(s),Next wheel
 17,Unit Orders,Build Oil Platform,B,Main Command Wheel (Home)
 17,Unit Orders,Return goods / oil,G,Main Command Wheel (Home)
 17,Unit Orders,Back,,Main Command Wheel (Home)
-18,Control Groups - Hold R1 to Assign,Group 1,1,Main Command Wheel (Home)
-18,Control Groups - Hold R1 to Assign,Group 2,2,Main Command Wheel (Home)
-18,Control Groups - Hold R1 to Assign,Group 3,3,Main Command Wheel (Home)
-18,Control Groups - Hold R1 to Assign,Group 4,4,Main Command Wheel (Home)
-18,Control Groups - Hold R1 to Assign,Group 5,5,Main Command Wheel (Home)
-18,Control Groups - Hold R1 to Assign,Group 6,6,Main Command Wheel (Home)
-18,Control Groups - Hold R1 to Assign,Group 7,7,Main Command Wheel (Home)
-18,Control Groups - Hold R1 to Assign,Group 8,8,Main Command Wheel (Home)
-18,Control Groups - Hold R1 to Assign,Group 9,9,Main Command Wheel (Home)
-18,Control Groups - Hold R1 to Assign,Group 0,0,Main Command Wheel (Home)
-18,Control Groups - Hold R1 to Assign,Back,,Main Command Wheel (Home)
+18,Control Groups - Hold L1 to Assign,Group 1,1,Main Command Wheel (Home)
+18,Control Groups - Hold L1 to Assign,Group 2,2,Main Command Wheel (Home)
+18,Control Groups - Hold L1 to Assign,Group 3,3,Main Command Wheel (Home)
+18,Control Groups - Hold L1 to Assign,Group 4,4,Main Command Wheel (Home)
+18,Control Groups - Hold L1 to Assign,Group 5,5,Main Command Wheel (Home)
+18,Control Groups - Hold L1 to Assign,Group 6,6,Main Command Wheel (Home)
+18,Control Groups - Hold L1 to Assign,Group 7,7,Main Command Wheel (Home)
+18,Control Groups - Hold L1 to Assign,Group 8,8,Main Command Wheel (Home)
+18,Control Groups - Hold L1 to Assign,Group 9,9,Main Command Wheel (Home)
+18,Control Groups - Hold L1 to Assign,Group 0,0,Main Command Wheel (Home)
+18,Control Groups - Hold L1 to Assign,Back,,Main Command Wheel (Home)
 19,Map and Game,Minimap mode,TAB,Main Command Wheel (Home)
 19,Map and Game,Bookmarks and center,,Map Bookmarks
 19,Map and Game,Game Menu,F10,Main Command Wheel (Home)

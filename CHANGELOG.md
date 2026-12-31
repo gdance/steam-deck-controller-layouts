@@ -1,5 +1,12 @@
 # Changelog
 
+## Warcraft II BNE v3.3 — experimental
+- R1 now holds Shift to add or remove units while clicking with the left hand.
+- L1 now holds Ctrl for control groups; tap/hold group shortcuts are unchanged.
+- Updated all 45 action sets, Control Groups menu title, guide, inventory and illustrated preview.
+- Static validation and simulated upgrade from v3.2 passed; physical gameplay test pending.
+- If Shift seems stuck, press and release R1. The swap improves ergonomics but is not a confirmed stuck-key fix.
+
 ## Desktop shortcuts
 - Added a one-time Desktop Mode setup archive with Install and Update launchers.
 - Install downloads the repository when needed; Update pulls the latest versions and installs all games.
