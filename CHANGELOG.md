@@ -1,5 +1,10 @@
 # Changelog
 
+## Superseded template cleanup
+- Repository installs and updates now archive explicitly listed older Warcraft II, UMK3 and MvC2 templates outside the Templates directory, only after their replacements are verified and all requested games install successfully.
+- Personal layouts, unrelated templates and icons are untouched. Existing games using an archived version may need to select the latest template after restarting Steam.
+- Refreshed Desktop shortcuts and rollback instructions. Game packages are unchanged.
+
 ## Arcade fighting game button-first update
 - Added MK1, MK2, MK3 and MK4 arcade-only templates: 49 fighter profiles, selected specials and finishers with both facing directions. No home ports and no WaveNet.
 - Every listed special entry in the new templates has a grip shortcut. Extra banks for longer lists; move wheels retained. Existing standard UMK3 v1.2 remains unchanged.

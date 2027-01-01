@@ -25,7 +25,7 @@ A collection of Steam Input templates for Steam and non-Steam games. Includes le
 
 Use your existing **Update Controller Layouts** Desktop shortcut, restart Steam, and apply **UMK3 Arcade - Character Specials v1.2 BETA** to Mortal Kombat: Legacy Kollection only. This is an experimental offline/training profile: static and mock installer checks passed, but the Steam Input macro timing needs physical testing. It does not automatically detect your fighter or facing direction.
 
-**v1.2 change:** All listed specials have grip shortcuts. Fighters with more than four moves use tap and brief hold on shared grips; others keep instant press. Kano: R4 tap = charged Cannonball, R4 hold = Upward Cannonball, L4 tap = Knife Throw, L4 hold = Air Throw, L5 = Choke Grab, R5 = Knife Swipe. Hold about 250 ms and release promptly; prolonged holds can extend the macro inputs. Tap/hold timing needs testing on Steam Deck. All radial and finisher bindings are unchanged; v1.1 remains installed for rollback.
+**v1.2 change:** All listed specials have grip shortcuts. Fighters with more than four moves use tap and brief hold on shared grips; others keep instant press. Kano: R4 tap = charged Cannonball, R4 hold = Upward Cannonball, L4 tap = Knife Throw, L4 hold = Air Throw, L5 = Choke Grab, R5 = Knife Swipe. Hold about 250 ms and release promptly; prolonged holds can extend the macro inputs. Tap/hold timing needs testing on Steam Deck. All radial and finisher bindings are unchanged; the updater archives v1.1 for rollback.
 
 ## Mortal Kombat: Legacy Kollection — MK, MKII, MK3, MK4 (arcade)
 
@@ -47,7 +47,7 @@ Select the matching controller template for each game in Steam. Pick your fighte
 - [Move inventory](marvel-vs-capcom-fighting-collection-mvc2-move-inventory.csv)
 - [Grip shortcut chart for all 56 fighters](marvel-vs-capcom-fighting-collection-mvc2-grip-shortcuts.csv)
 
-Use **Update Controller Layouts**, restart Steam, and select **MvC2 Arcade - Button Specials v1.1 BETA** under Templates for the collection. Launch MvC2 only. R1/R2 remain assists; universal retains R4/R5 tap assist/hold tag. L1/L2 retain the game's native Special/Hyper commands. Named profiles need manual selection after tags and facing changes. The original v1.0 template remains installed for rollback. The 235 action sets, tap/hold timing, move names, and exact in-game controls require physical testing. Offline/training use only.
+Use **Update Controller Layouts**, restart Steam, and select **MvC2 Arcade - Button Specials v1.1 BETA** under Templates for the collection. Launch MvC2 only. R1/R2 remain assists; universal retains R4/R5 tap assist/hold tag. L1/L2 retain the game's native Special/Hyper commands. Named profiles need manual selection after tags and facing changes. The updater archives the original v1.0 template for rollback. The 235 action sets, tap/hold timing, move names, and exact in-game controls require physical testing. Offline/training use only.
 
 ## Install and update with Desktop shortcuts (no typing)
 
@@ -60,7 +60,7 @@ Use **Update Controller Layouts**, restart Steam, and select **MvC2 Arcade - But
 
 **Already using the shortcuts?** Run **Update Controller Layouts** once more. It refreshes your existing managed shortcuts automatically. This first run may still show old Steam overlay `wrong ELF class` warnings. Later shortcut launches drop the inherited preload environment for the updater only; the scripts also remove Steam's overlay library during manual runs. Real Git, ZIP and installer errors remain visible. Steam itself and gameplay overlays are not changed.
 
-The shortcuts run only when clicked, display the results in Konsole, and preserve previous versioned Steam templates. They require Git and unzip, no sudo. Restart Steam after installation and select the latest template. The ZIP includes its readable Bash source; setup itself does not contact the network.
+The shortcuts run only when clicked, display the results in Konsole, and archive explicitly listed superseded templates outside the Steam template list. They require Git and unzip, no sudo. Restart Steam after installation and select the latest template. The ZIP includes its readable Bash source; setup itself does not contact the network.
 
 ## Install on Steam Deck
 
@@ -85,12 +85,16 @@ cd ~/steam-deck-controller-layouts
 bash update.sh warcraft-ii-bne
 ```
 
-This pulls the latest changes and installs the selected game. Choose the newer template after restarting Steam. Previous versioned templates remain available for rollback. The updater refuses to proceed with local changes or merge commits.
+This pulls the latest changes and installs the selected game. Choose the newer template after restarting Steam. Superseded managed templates are archived for rollback, not permanently deleted. The updater refuses to proceed with local changes or merge commits.
+
+### Older template cleanup
+
+After successful installation, the repository updater removes only the explicitly listed superseded template filenames for the installed games from Steam's Templates list. The old files move to a unique per-run backup folder under `~/.local/share/Steam/controller_base/retired-controller-layouts/` (or the same relative location under a custom Steam root). Unrelated template files, personal Steam Input configurations and all icons are left untouched. A game still referencing an archived template may need you to reselect the latest layout after restarting Steam; the updater does not automatically change active layouts. To restore an old template, copy its VDF from the backup folder into `controller_base/templates/` and restart Steam. The standalone per-game ZIP installers do not archive other versions.
 
 Other games can be listed with `bash install.sh --list`. Install everything with `bash install.sh --all` or update everything with `bash update.sh --all`.
 
 ## Adding layouts
 
-Each game lives in a separate `<game-slug>.zip` package at the repository root. Within the ZIP, include a matching top-level `<game-slug>/` folder, the versioned VDF, optional icons, documentation, and a game-specific `install.sh` supporting `--steam-root PATH`. Root scripts discover the packages automatically. Name template versions separately and use unique icon prefixes. Test against a mock Steam directory and on a physical Deck.
+Each game lives in a separate `<game-slug>.zip` package at the repository root. Within the ZIP, include a matching top-level `<game-slug>/` folder, the versioned VDF, optional icons, documentation, and a game-specific `install.sh` supporting `--steam-root PATH`. Root scripts discover the packages automatically. Name template versions separately and use unique icon prefixes. Update the exact retirement allowlist in root `install.sh` when publishing a new version (set the replacement filename and retain the previous filename in the list). Test against a mock Steam directory and on a physical Deck.
 
 This project is independent of Valve, Blizzard, Capcom, Marvel, and the Mortal Kombat rights holders. All included icons are original generic fantasy artwork or typographic badges. No game executables, copyrighted game assets, personal configuration logs, account IDs, or credentials are included. Version 3.2 was installed and used on a physical Steam Deck; v3.3 still needs gameplay verification.

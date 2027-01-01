@@ -154,7 +154,7 @@ DESKTOP
             bash install.sh --all
         fi
         printf '\nFinished. Restart Steam, then choose the newest controller template.\n'
-        printf 'Older versioned templates are left in place. Close this window when ready.\n'
+        printf 'Superseded managed templates were archived if present. Close this window when ready.\n'
         ;;
     *) fail "Unknown command: $mode";;
 esac
