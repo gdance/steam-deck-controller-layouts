@@ -1,4 +1,4 @@
-MVC2 ARCADE — TEAM COMBAT & SPECIALS v1.0 BETA
+MVC2 ARCADE — BUTTON SPECIALS v1.1 BETA
 Marvel vs. Capcom Fighting Collection: Arcade Classics (Steam app 2634890)
 Steam Deck / Steam Input — left-handed friendly, offline and training only
 
@@ -6,7 +6,7 @@ INSTALL (existing shortcut — no typing)
 1. Switch to Desktop Mode. Double-click Update Controller Layouts.
 2. Restart Steam or reboot. Return to Gaming Mode.
 3. Open the collection's Controller Settings -> Templates and apply
-   MvC2 Arcade - Team Combat & Specials v1.0 BETA.
+   MvC2 Arcade - Button Specials v1.1 BETA.
 4. Launch Marvel vs. Capcom 2 (not Marvel vs. Capcom 1 or another title).
    Select offline Training first. This template is not intended for the
    other six titles in the collection.
@@ -33,13 +33,15 @@ R2                     Assist 2
 Menu / View            Normal Start / Select controls
 Right trackpad         Specials wheel; click Choose fighter for named moves
 Left trackpad          Hyper Combo and team utilities
-L3 (left stick click)  Return immediately to universal mode
+L3 (left stick click)  Named mode: tap swaps Special/Hyper grip bank;
+                       hold ~500 ms resets to Universal. From menus: reset.
 R3 (right stick click) Switch facing in a named fighter profile
-L4                     Main special (universal or selected fighter)
-L5                     Main hyper (universal or selected fighter)
-R4                     Tap: Assist 1; hold: Tag 1
-R5                     Tap: Assist 2; hold: Tag 2
-
+L4 / R4 / L5 / R5      Named: moves 1-4; hold ~250 ms for moves 5-8
+                       where assigned. Immediate press if no hold move.
+Universal mode         L4 Easy Special, L5 Easy Hyper, R4/R5 tap Assist /
+                       hold Tag.
+R1/R2                  Assist 1/2 in ALL banks. Manual LP+LK / HP+HK tags.
+ 
 TO USE UNIVERSAL MODE (recommended first)
 The template starts in Universal - current fighter. No need to select a
 controller character. It uses the game's own accessibility shortcuts,
@@ -61,29 +63,31 @@ Selecting a Steam Input profile does not select a fighter in the game.
 The profile starts facing RIGHT. Click R3 when your fighter faces LEFT
 (and again after another cross-up). You can also choose the last-but-one
 wedge on the specials wheel to switch facing. The final wedge opens
-the roster picker. L3 returns directly to Universal from any menu.
-The right wheel contains named special moves and the left wheel named
-hyper combos plus team utilities. L4 and L5 execute the first named
-special and hyper respectively. L1/L2 remain native special/hyper.
-R4/R5 tap and hold keep their assist/tag function regardless of profile.
-If you tag or your active fighter is KO'd, named profiles do NOT detect
-the new fighter. Reselect that fighter or use L3 for universal mode.
+the roster picker. In named mode, L3 tap swaps the grip bank between
+SPECIAL BUTTONS and HYPER BUTTONS. Hold L3 for about 500 ms to reset to
+Universal. If that fails, Choose fighter -> Universal is the wheel fallback.
+L3 bank switching never selects a move. R3 preserves the current bank;
+the facing wedge on the right wheel returns to Special buttons.
+Both move wheels stay available in either bank. Four grip buttons are
+assigned in order L4, R4, L5, R5, with additional hold moves (250 ms) as
+needed; release promptly. A single assigned move fires on initial press.
+L1/L2 remain native Special/Hyper. R1/R2 remain direct assists, and you
+can manually tag via LP+LK or HP+HK. For one-button tag use Universal.
+If the active fighter changes via tag or KO, manually choose the new
+fighter profile, or use Universal mode which follows the active fighter.
 
-EXAMPLES OF GRIP SHORTCUTS
-Fighter         L4 (main special)      L5 (main hyper)
-Ryu             Hadoken                Shinku Hadoken
-Spider-Man      Web Ball               Maximum Spider
-Wolverine       Berserker Barrage      Berserker Barrage X
-Iron Man        Unibeam                Proton Cannon
-Magneto         EM Disruptor           Magnetic Shockwave
-Storm           Whirlwind              Ice Storm
-Cable           Viper Beam             Hyper Viper Beam
-Sentinel        Rocket Punch low       Plasma Storm
-Every fighter's shortcut is in GRIP SHORTCUTS.csv; all named entries
-are listed in MOVE INVENTORY.csv.
-
+EXAMPLE: RYU
+Choose Ryu from the right wheel once; begin in Special buttons.
+Use L4 for Hadoken and R4 for Shoryuken (see GRIP SHORTCUTS.csv for the
+remaining exact bindings). Tap L3 to change to the Hyper buttons.
+Use L4 for Shinku Hadoken. Tap L3 again to return to specials. 
+The full chart maps all 396 named entries to grip buttons, with each
+fighter's Special and Hyper bank shown separately. No chord is required
+to activate named moves. Labels are conventional arcade move names;
+exact wording in the collection's in-game list has NOT been verified.
+ 
 TEAM & MOVEMENT
-R4 / R5 tap calls an assist on release; hold around 300 ms then release
+In UNIVERSAL MODE only, R4 / R5 tap calls an assist on release; hold around 300 ms then release
 to tag the corresponding reserve fighter. The held input is a simultaneous
 pair (light punches/kicks for Tag 1; heavy punches/kicks for Tag 2).
 A tag only works when the game allows it; the old named profile remains
@@ -107,16 +111,16 @@ FIRST TEST
   The collection's one-button moves are disabled for ranked play.
 - Choose Ryu in-game; right trackpad -> Choose fighter -> group -> Ryu.
   Facing RIGHT, release movement and press L4. Expect Hadoken.
-  Then test the Shoryuken wedge, L5 hyper (with meter), R3 facing swap.
-- Test R4 tap then R4 hold separately; repeat for R5.
+  Then test R4 Shoryuken, L3 -> L4 hyper (with meter), R3 facing swap.
+- Test a fighter with >4 specials for tap vs hold separation; in Universal test assist/tag.
 - If a named motion fails, check facing and mapping, try the native L1
   or direction + L1 action, and report the move/input history.
 - Do not use this macro template for online competitive matches.
   Use a standard gamepad layout for online modes.
 
 COVERAGE AND LIMITATIONS
-56 character profiles (112 facing variants), 396 selected named entries
-(240 specials, 156 hyper entries), and the universal built-in shortcuts.
+56 character profiles (224 named bank/facing combinations), 396 selected named entries
+(240 specials, 156 hyper entries), and the universal built-in shortcuts. Every listed named entry has a grip shortcut.
 Some entries represent ground/air contexts of the same input.
 This is broad starting coverage, not a promise of every possible move,
 strength, direction, follow-up or transformation. Some contextual moves
@@ -130,6 +134,6 @@ direction holds across diagonals (55 ms directional steps, 75 ms final
 attack). Actual Steam Input parsing and arcade timing are unverified.
 Core input mappings have passed static checks and mock installation;
 there has not been a physical Deck gameplay test of this release.
-If the client has trouble with the 123 action sets, use the standard
+If the client has trouble with the 235 action sets, use the standard
 gamepad template and let us know. The installer never activates a layout,
 changes game files or publishes to Steam Community.

@@ -1,0 +1,217 @@
+Game,Character,Bank,Grip,Tap / press,Long press
+MK1,Johnny Cage,1,L4,Green Bolt,
+MK1,Johnny Cage,1,R4,Shadow Kick,
+MK1,Johnny Cage,1,L5,Ball Breaker,
+MK1,Johnny Cage,1,R5,,
+MK1,Kano,1,L4,Knife Throw,
+MK1,Kano,1,R4,Spin Attack,
+MK1,Kano,1,L5,,
+MK1,Kano,1,R5,,
+MK1,Raiden,1,L4,Lightning,
+MK1,Raiden,1,R4,Torpedo,
+MK1,Raiden,1,L5,Teleport,
+MK1,Raiden,1,R5,,
+MK1,Liu Kang,1,L4,Fireball,
+MK1,Liu Kang,1,R4,Flying Kick,
+MK1,Liu Kang,1,L5,,
+MK1,Liu Kang,1,R5,,
+MK1,Scorpion,1,L4,Spear,
+MK1,Scorpion,1,R4,Teleport,
+MK1,Scorpion,1,L5,,
+MK1,Scorpion,1,R5,,
+MK1,Sub-Zero,1,L4,Ice Freeze,
+MK1,Sub-Zero,1,R4,Slide,
+MK1,Sub-Zero,1,L5,,
+MK1,Sub-Zero,1,R5,,
+MK1,Sonya,1,L4,Ring Toss,
+MK1,Sonya,1,R4,Leg Grab,
+MK1,Sonya,1,L5,Square Flight,
+MK1,Sonya,1,R5,Ring Toss (alternate arcade revision),
+MK2,Liu Kang,1,L4,High Fireball,
+MK2,Liu Kang,1,R4,Low Fireball,
+MK2,Liu Kang,1,L5,Flying Kick,
+MK2,Liu Kang,1,R5,Bicycle Kick,
+MK2,Kung Lao,1,L4,Hat Throw,Headbutt (close)
+MK2,Kung Lao,1,R4,Teleport,
+MK2,Kung Lao,1,L5,Whirlwind Spin,
+MK2,Kung Lao,1,R5,Diving Kick (air),
+MK2,Johnny Cage,1,L4,Low Green Bolt,Ball Breaker (close)
+MK2,Johnny Cage,1,R4,High Green Bolt,Drop Kick (close)
+MK2,Johnny Cage,1,L5,Shadow Kick,
+MK2,Johnny Cage,1,R5,Shadow Uppercut,
+MK2,Reptile,1,L4,Acid Spit,
+MK2,Reptile,1,R4,Slide,
+MK2,Reptile,1,L5,Forceball,
+MK2,Reptile,1,R5,Invisibility,
+MK2,Sub-Zero,1,L4,Freeze,
+MK2,Sub-Zero,1,R4,Ground Freeze,
+MK2,Sub-Zero,1,L5,Slide,
+MK2,Sub-Zero,1,R5,,
+MK2,Shang Tsung,1,L4,Flaming Skull,Morph Kung Lao
+MK2,Shang Tsung,1,R4,Two Flaming Skulls,Morph Johnny Cage
+MK2,Shang Tsung,1,L5,Three Flaming Skulls,Morph Reptile
+MK2,Shang Tsung,1,R5,Morph Liu Kang,Morph Sub-Zero
+MK2,Shang Tsung,2,L4,Morph Kitana,Morph Scorpion
+MK2,Shang Tsung,2,R4,Morph Jax,Morph Raiden
+MK2,Shang Tsung,2,L5,Morph Mileena,
+MK2,Shang Tsung,2,R5,Morph Baraka,
+MK2,Kitana,1,L4,Fan Throw,
+MK2,Kitana,1,R4,Fan Lift,
+MK2,Kitana,1,L5,Flying Punch,
+MK2,Kitana,1,R5,Fan Swipe,
+MK2,Jax,1,L4,Energy Wave,Body Slam follow-up (after throw)
+MK2,Jax,1,R4,Gotcha Grab,
+MK2,Jax,1,L5,Ground Pound,
+MK2,Jax,1,R5,Back Breaker (air),
+MK2,Mileena,1,L4,Sai Throw,
+MK2,Mileena,1,R4,Teleport Kick,
+MK2,Mileena,1,L5,Ground Roll,
+MK2,Mileena,1,R5,,
+MK2,Baraka,1,L4,Blade Spark,
+MK2,Baraka,1,R4,Blade Fury,
+MK2,Baraka,1,L5,Blade Swipe,
+MK2,Baraka,1,R5,Double Kick,
+MK2,Scorpion,1,L4,Spear,
+MK2,Scorpion,1,R4,Teleport,
+MK2,Scorpion,1,L5,Scissors,
+MK2,Scorpion,1,R5,Air Throw (air),
+MK2,Raiden,1,L4,Lightning,
+MK2,Raiden,1,R4,Torpedo,
+MK2,Raiden,1,L5,Teleport,
+MK2,Raiden,1,R5,Electric Grab (2 players),
+MK3,Shang Tsung,1,L4,Single Fireball,Morph Cyrax
+MK3,Shang Tsung,1,R4,Double Fireballs,Morph Jax
+MK3,Shang Tsung,1,L5,Triple Fireballs,Morph Kabal
+MK3,Shang Tsung,1,R5,Triple Ground Fireballs,Morph Kano
+MK3,Shang Tsung,2,L4,Morph Kung Lao,Morph Sheeva
+MK3,Shang Tsung,2,R4,Morph Liu Kang,Morph Sindel
+MK3,Shang Tsung,2,L5,Morph Nightwolf,Morph Sonya
+MK3,Shang Tsung,2,R5,Morph Sektor,Morph Stryker
+MK3,Shang Tsung,3,L4,Morph Sub-Zero,
+MK3,Shang Tsung,3,R4,,
+MK3,Shang Tsung,3,L5,,
+MK3,Shang Tsung,3,R5,,
+MK3,Sindel,1,L4,Fireball,
+MK3,Sindel,1,R4,Air Fireball (air),
+MK3,Sindel,1,L5,Scream,
+MK3,Sindel,1,R5,Float,
+MK3,Jax,1,L4,Single Shot,Gotcha Grab
+MK3,Jax,1,R4,Double Shot,Backbreaker (air)
+MK3,Jax,1,L5,Bionic Rush,Quadruple Slam (after throw)
+MK3,Jax,1,R5,Ground Smash,
+MK3,Kano,1,L4,Knife Throw,Air Throw (air)
+MK3,Kano,1,R4,Knife Uppercut,
+MK3,Kano,1,L5,Roll,
+MK3,Kano,1,R5,Strangle Grab,
+MK3,Liu Kang,1,L4,High Fireball,
+MK3,Liu Kang,1,R4,Low Fireball,
+MK3,Liu Kang,1,L5,Flying Kick,
+MK3,Liu Kang,1,R5,Bicycle Kick,
+MK3,Sonya,1,L4,Energy Rings,
+MK3,Sonya,1,R4,Flying Punch,
+MK3,Sonya,1,L5,Leg Grab,
+MK3,Sonya,1,R5,Bicycle Kick,
+MK3,Stryker,1,L4,High Grenade,
+MK3,Stryker,1,R4,Low Grenade,
+MK3,Stryker,1,L5,Baton Throw,
+MK3,Stryker,1,R5,Baton Trip,
+MK3,Smoke,1,L4,Harpoon,
+MK3,Smoke,1,R4,Teleport Uppercut,
+MK3,Smoke,1,L5,Air Throw (air),
+MK3,Smoke,1,R5,Invisibility,
+MK3,Sub-Zero,1,L4,Ice Blast,Ice Shower Front
+MK3,Sub-Zero,1,R4,Slide,Ice Shower Behind
+MK3,Sub-Zero,1,L5,Ice Clone,
+MK3,Sub-Zero,1,R5,Ice Shower,
+MK3,Cyrax,1,L4,Green Net,Air Throw (opponent air)
+MK3,Cyrax,1,R4,Teleport,Air Throw (follow-up)
+MK3,Cyrax,1,L5,Far Bomb Toss,
+MK3,Cyrax,1,R5,Near Bomb Toss,
+MK3,Sektor,1,L4,Missile,
+MK3,Sektor,1,R4,Heat Seeking Missile,
+MK3,Sektor,1,L5,Teleport Punch,
+MK3,Sektor,1,R5,,
+MK3,Nightwolf,1,L4,Shoulder Ram,
+MK3,Nightwolf,1,R4,Arrow Shot,
+MK3,Nightwolf,1,L5,Hatchet Swipe,
+MK3,Nightwolf,1,R5,Projectile Reflection,
+MK3,Sheeva,1,L4,Fireball,
+MK3,Sheeva,1,R4,Ground Stomp,
+MK3,Sheeva,1,L5,Teleport Stomp,
+MK3,Sheeva,1,R5,,
+MK3,Kung Lao,1,L4,Hat Throw,
+MK3,Kung Lao,1,R4,Diving Kick (air),
+MK3,Kung Lao,1,L5,Spinning Shield,
+MK3,Kung Lao,1,R5,Teleport Attack,
+MK3,Kabal,1,L4,Fireball,
+MK3,Kabal,1,R4,Tornado Spin,
+MK3,Kabal,1,L5,Ground Razor,
+MK3,Kabal,1,R5,,
+MK4,Kai,1,L4,Falling Fireball,Handstand
+MK4,Kai,1,R4,Rising Fireball,Handstand Leg Spin (during handstand)
+MK4,Kai,1,L5,Flying Fist,Handstand Kick (during handstand)
+MK4,Kai,1,R5,Slide,Spear (weapon)
+MK4,Kai,2,L4,Handstand Exit,
+MK4,Kai,2,R4,,
+MK4,Kai,2,L5,,
+MK4,Kai,2,R5,,
+MK4,Raiden,1,L4,Spark,
+MK4,Raiden,1,R4,Torpedo,
+MK4,Raiden,1,L5,Teleport,
+MK4,Raiden,1,R5,Mallet (weapon),
+MK4,Shinnok,1,L4,Staff (weapon),Impersonate Reptile
+MK4,Shinnok,1,R4,Impersonate Kai,Impersonate Scorpion
+MK4,Shinnok,1,L5,Impersonate Raiden,Impersonate Jax
+MK4,Shinnok,1,R5,Impersonate Liu Kang,Impersonate Reiko
+MK4,Shinnok,2,L4,Impersonate Johnny Cage,Impersonate Sub-Zero
+MK4,Shinnok,2,R4,Impersonate Jarek,Impersonate Quan Chi
+MK4,Shinnok,2,L5,Impersonate Tanya,Impersonate Sonya
+MK4,Shinnok,2,R5,Impersonate Fujin,
+MK4,Liu Kang,1,L4,Fireball,Sword (weapon)
+MK4,Liu Kang,1,R4,Low Fireball,
+MK4,Liu Kang,1,L5,Flying Kick,
+MK4,Liu Kang,1,R5,Bicycle Kick,
+MK4,Reptile,1,L4,Acid Spit,Battle Axe (weapon)
+MK4,Reptile,1,R4,Invisibility,
+MK4,Reptile,1,L5,Dash Punch,
+MK4,Reptile,1,R5,Super Krawl,
+MK4,Scorpion,1,L4,Spear,Sword (weapon)
+MK4,Scorpion,1,R4,Teleport Punch,
+MK4,Scorpion,1,L5,Spit Fire,
+MK4,Scorpion,1,R5,Air Throw (air),
+MK4,Jax,1,L4,Missile,Quad Throw (close)
+MK4,Jax,1,R4,Energy Wave,Club (weapon)
+MK4,Jax,1,L5,Dash Punch,
+MK4,Jax,1,R5,Back Breaker (air),
+MK4,Reiko,1,L4,Throw Shurikens,Club (weapon)
+MK4,Reiko,1,R4,Teleport,Teleport Slam follow-up
+MK4,Reiko,1,L5,Circular Teleport,
+MK4,Reiko,1,R5,Flip Kick,
+MK4,Johnny Cage,1,L4,Low Fireball,Crotch Punch
+MK4,Johnny Cage,1,R4,High Fireball,Weapon
+MK4,Johnny Cage,1,L5,Shadow Kick,
+MK4,Johnny Cage,1,R5,Shadow Uppercut,
+MK4,Jarek,1,L4,Projectile,Sword (weapon)
+MK4,Jarek,1,R4,Cannonball,
+MK4,Jarek,1,L5,Vertical Roll,
+MK4,Jarek,1,R5,Ground Slam,
+MK4,Tanya,1,L4,Fireball,Boomerang (weapon)
+MK4,Tanya,1,R4,Downward Fireball (air),
+MK4,Tanya,1,L5,Forward Drill Kick,
+MK4,Tanya,1,R5,Split Kick,
+MK4,Fujin,1,L4,Whirlwind,Slam (while levitating)
+MK4,Fujin,1,R4,Flying Knee,Crossbow (weapon)
+MK4,Fujin,1,L5,Dive Kick (air),
+MK4,Fujin,1,R5,Levitate,
+MK4,Sub-Zero,1,L4,Freeze,
+MK4,Sub-Zero,1,R4,Ice Clone,
+MK4,Sub-Zero,1,L5,Slide,
+MK4,Sub-Zero,1,R5,Ice Club (weapon),
+MK4,Quan Chi,1,L4,Green Skull,Slide
+MK4,Quan Chi,1,R4,Weapon Steal,Club (weapon)
+MK4,Quan Chi,1,L5,Teleport Stomp,
+MK4,Quan Chi,1,R5,Air Throw (air),
+MK4,Sonya,1,L4,Fireball,Cartwheel
+MK4,Sonya,1,R4,Leg Grab,Air Throw (air)
+MK4,Sonya,1,L5,Square Wave Punch,Blade Wheel (weapon)
+MK4,Sonya,1,R5,Bicycle Kick,

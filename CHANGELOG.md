@@ -1,5 +1,11 @@
 # Changelog
 
+## Arcade fighting game button-first update
+- Added MK1, MK2, MK3 and MK4 arcade-only templates: 49 fighter profiles, selected specials and finishers with both facing directions. No home ports and no WaveNet.
+- Every listed special entry in the new templates has a grip shortcut. Extra banks for longer lists; move wheels retained. Existing standard UMK3 v1.2 remains unchanged.
+- MvC2 v1.1 assigns all 396 listed named special/hyper entries to L4/R4/L5/R5 via two banks and press/tap/hold. L3 switches banks or resets with a long press, R3 switches facing. Right/left move wheels and universal mode preserved.
+- Conventional arcade move titles; not verified against the live in-game lists. New versions are experimental, static and mock installation checks only. Preserve old templates, no changes to Warcraft II or the updater.
+
 ## MvC2 Arcade v1.0 BETA — experimental
 - Added a standalone game package for Marvel vs. Capcom Fighting Collection: Arcade Classics (Marvel vs. Capcom 2).
 - All 56 playable fighters, 396 selected named special/hyper entries, mirrored directions and 123 action sets.

@@ -1,0 +1,467 @@
+Game,Character,Type,Move,Relative inputs,Bank,Grip shortcut,Menu
+MK1,Johnny Cage,Special,Green Bolt,B F LP,1,L4 press,Right pad
+MK1,Johnny Cage,Special,Shadow Kick,B F LK,1,R4 press,Right pad
+MK1,Johnny Cage,Special,Ball Breaker,BL+LP,1,L5 press,Right pad
+MK1,Johnny Cage,Finisher,Fatality (close),F F F HP,,,Left pad
+MK1,Kano,Special,Knife Throw,{BL} B F,1,L4 press,Right pad
+MK1,Kano,Special,Spin Attack,{BL} F D B U F,1,R4 press,Right pad
+MK1,Kano,Finisher,Fatality (close),B D F LP,,,Left pad
+MK1,Raiden,Special,Lightning,D F LP,1,L4 press,Right pad
+MK1,Raiden,Special,Torpedo,B B F,1,R4 press,Right pad
+MK1,Raiden,Special,Teleport,D U,1,L5 press,Right pad
+MK1,Raiden,Finisher,Fatality (close),F B B B HP,,,Left pad
+MK1,Liu Kang,Special,Fireball,F F HP,1,L4 press,Right pad
+MK1,Liu Kang,Special,Flying Kick,F F HK,1,R4 press,Right pad
+MK1,Liu Kang,Finisher,Fatality,{BL} F D B U F,,,Left pad
+MK1,Scorpion,Special,Spear,B B LP,1,L4 press,Right pad
+MK1,Scorpion,Special,Teleport,D B HP,1,R4 press,Right pad
+MK1,Scorpion,Finisher,Fatality (half screen),{BL} U U,,,Left pad
+MK1,Sub-Zero,Special,Ice Freeze,D F LP,1,L4 press,Right pad
+MK1,Sub-Zero,Special,Slide,B+LP+LK+BL,1,R4 press,Right pad
+MK1,Sub-Zero,Finisher,Fatality (close),F D F HP,,,Left pad
+MK1,Sonya,Special,Ring Toss,LP B LP,1,L4 press,Right pad
+MK1,Sonya,Special,Leg Grab,D+BL+LP+LK,1,R4 press,Right pad
+MK1,Sonya,Special,Square Flight,F B HP,1,L5 press,Right pad
+MK1,Sonya,Special,Ring Toss (alternate arcade revision),B LP B LP,1,R5 press,Right pad
+MK1,Sonya,Finisher,Fatality,F F B B BL,,,Left pad
+MK2,Liu Kang,Special,High Fireball,F F HP,1,L4 press,Right pad
+MK2,Liu Kang,Special,Low Fireball,F F LP,1,R4 press,Right pad
+MK2,Liu Kang,Special,Flying Kick,F F HK,1,L5 press,Right pad
+MK2,Liu Kang,Special,Bicycle Kick,LK@4200,1,R5 press,Right pad
+MK2,Liu Kang,Finisher,Fatality 1 (close),D F B B HK,,,Left pad
+MK2,Liu Kang,Finisher,Fatality 2 (sweep),{BL} D F U B D F,,,Left pad
+MK2,Liu Kang,Finisher,Friendship,F B B B LK,,,Left pad
+MK2,Liu Kang,Finisher,Babality,D D F B LK,,,Left pad
+MK2,Liu Kang,Finisher,Stage (close),{BL} B F F LK,,,Left pad
+MK2,Kung Lao,Special,Hat Throw,B F LP,1,L4 tap,Right pad
+MK2,Kung Lao,Special,Teleport,D U,1,R4 press,Right pad
+MK2,Kung Lao,Special,Whirlwind Spin,U U LK,1,L5 press,Right pad
+MK2,Kung Lao,Special,Diving Kick (air),D+HK,1,R5 press,Right pad
+MK2,Kung Lao,Special,Headbutt (close),HP,1,L4 hold,Right pad
+MK2,Kung Lao,Finisher,Fatality 1 (sweep),F F F LK,,,Left pad
+MK2,Kung Lao,Finisher,Fatality 2 (far),{LP} B F !,,,Left pad
+MK2,Kung Lao,Finisher,Friendship,B B B D HK,,,Left pad
+MK2,Kung Lao,Finisher,Babality,B B F F HK,,,Left pad
+MK2,Kung Lao,Finisher,Stage (close),F F F HP,,,Left pad
+MK2,Johnny Cage,Special,Low Green Bolt,B D F LP,1,L4 tap,Right pad
+MK2,Johnny Cage,Special,High Green Bolt,F D B HP,1,R4 tap,Right pad
+MK2,Johnny Cage,Special,Shadow Kick,B F LK,1,L5 press,Right pad
+MK2,Johnny Cage,Special,Shadow Uppercut,B D B HP,1,R5 press,Right pad
+MK2,Johnny Cage,Special,Ball Breaker (close),BL+LP,1,L4 hold,Right pad
+MK2,Johnny Cage,Special,Drop Kick (close),HK,1,R4 hold,Right pad
+MK2,Johnny Cage,Finisher,Fatality 1 (close),D D F F LP,,,Left pad
+MK2,Johnny Cage,Finisher,Fatality 2 (close),F F D U,,,Left pad
+MK2,Johnny Cage,Finisher,Friendship,D D D D HK,,,Left pad
+MK2,Johnny Cage,Finisher,Babality,B B B HK,,,Left pad
+MK2,Johnny Cage,Finisher,Stage (close),D D D HK,,,Left pad
+MK2,Reptile,Special,Acid Spit,F F HP,1,L4 press,Right pad
+MK2,Reptile,Special,Slide,B+LP+LK+BL,1,R4 press,Right pad
+MK2,Reptile,Special,Forceball,B B HP+LP,1,L5 press,Right pad
+MK2,Reptile,Special,Invisibility,{BL} U U D HP,1,R5 press,Right pad
+MK2,Reptile,Finisher,Fatality 1 (half),B B D LP,,,Left pad
+MK2,Reptile,Finisher,Fatality 2 (invisible close),F F D HK,,,Left pad
+MK2,Reptile,Finisher,Friendship,B B D LK,,,Left pad
+MK2,Reptile,Finisher,Babality,D B B LK,,,Left pad
+MK2,Reptile,Finisher,Stage (close),D F F BL,,,Left pad
+MK2,Sub-Zero,Special,Freeze,D F LP,1,L4 press,Right pad
+MK2,Sub-Zero,Special,Ground Freeze,D B LK,1,R4 press,Right pad
+MK2,Sub-Zero,Special,Slide,B+LP+LK+BL,1,L5 press,Right pad
+MK2,Sub-Zero,Finisher,Deep Freeze (part 1 sweep),F F D HK,,,Left pad
+MK2,Sub-Zero,Finisher,Deep Freeze (part 2 close),F D F F HP,,,Left pad
+MK2,Sub-Zero,Finisher,Fatality 2 (far),{LP} B B D F,,,Left pad
+MK2,Sub-Zero,Finisher,Friendship,B B D HK,,,Left pad
+MK2,Sub-Zero,Finisher,Babality,D B B HK,,,Left pad
+MK2,Sub-Zero,Finisher,Stage (close),D F F BL,,,Left pad
+MK2,Shang Tsung,Special,Flaming Skull,B B HP,1,L4 tap,Right pad
+MK2,Shang Tsung,Special,Two Flaming Skulls,B B F HP,1,R4 tap,Right pad
+MK2,Shang Tsung,Special,Three Flaming Skulls,B B F F HP,1,L5 tap,Right pad
+MK2,Shang Tsung,Special,Morph Liu Kang,B F F BL,1,R5 tap,Right pad
+MK2,Shang Tsung,Special,Morph Kung Lao,B D B HK,1,L4 hold,Right pad
+MK2,Shang Tsung,Special,Morph Johnny Cage,B B D LP,1,R4 hold,Right pad
+MK2,Shang Tsung,Special,Morph Reptile,[BL] U D HP,1,L5 hold,Right pad
+MK2,Shang Tsung,Special,Morph Sub-Zero,F D F HP,1,R5 hold,Right pad
+MK2,Shang Tsung,Finisher,Fatality 1 (sweep),HK@2200,,,Left pad
+MK2,Shang Tsung,Finisher,Fatality 2 (close),U D U LK,,,Left pad
+MK2,Shang Tsung,Finisher,Friendship,B B D F HK,,,Left pad
+MK2,Shang Tsung,Finisher,Babality,B F D HK,,,Left pad
+MK2,Shang Tsung,Finisher,Stage (close),[BL] D D U D,,,Left pad
+MK2,Shang Tsung,Special,Morph Kitana,BL BL BL,2,L4 tap,Right pad
+MK2,Shang Tsung,Special,Morph Jax,D F B HK,2,R4 tap,Right pad
+MK2,Shang Tsung,Special,Morph Mileena,HP@2200,2,L5 press,Right pad
+MK2,Shang Tsung,Special,Morph Baraka,D D LK,2,R5 press,Right pad
+MK2,Shang Tsung,Special,Morph Scorpion,{BL} U U,2,L4 hold,Right pad
+MK2,Shang Tsung,Special,Morph Raiden,D B F LK,2,R4 hold,Right pad
+MK2,Kitana,Special,Fan Throw,F F HP+LP,1,L4 press,Right pad
+MK2,Kitana,Special,Fan Lift,B B B HP,1,R4 press,Right pad
+MK2,Kitana,Special,Flying Punch,F D B HP,1,L5 press,Right pad
+MK2,Kitana,Special,Fan Swipe,B+HP,1,R5 press,Right pad
+MK2,Kitana,Finisher,Fatality 1 (close),BL BL BL HK,,,Left pad
+MK2,Kitana,Finisher,Fatality 2 (close),{LK} F F D F,,,Left pad
+MK2,Kitana,Finisher,Friendship,{BL} D D D U LK,,,Left pad
+MK2,Kitana,Finisher,Babality,D D D LK,,,Left pad
+MK2,Kitana,Finisher,Stage (close),F D F HK,,,Left pad
+MK2,Jax,Special,Energy Wave,F D B HK,1,L4 tap,Right pad
+MK2,Jax,Special,Gotcha Grab,F F LP,1,R4 press,Right pad
+MK2,Jax,Special,Ground Pound,LK@3200,1,L5 press,Right pad
+MK2,Jax,Special,Back Breaker (air),BL,1,R5 press,Right pad
+MK2,Jax,Special,Body Slam follow-up (after throw),HP HP HP HP,1,L4 hold,Right pad
+MK2,Jax,Finisher,Fatality 1 (near sweep),BL BL BL BL LP,,,Left pad
+MK2,Jax,Finisher,Fatality 2 (close),{LP} F F F,,,Left pad
+MK2,Jax,Finisher,Friendship,D D U U LK,,,Left pad
+MK2,Jax,Finisher,Babality,D U D U LK,,,Left pad
+MK2,Jax,Finisher,Stage (close),U U D LK,,,Left pad
+MK2,Mileena,Special,Sai Throw,HP@2200,1,L4 press,Right pad
+MK2,Mileena,Special,Teleport Kick,F F LK,1,R4 press,Right pad
+MK2,Mileena,Special,Ground Roll,B B D HK,1,L5 press,Right pad
+MK2,Mileena,Finisher,Fatality 1 (close),F B F LP,,,Left pad
+MK2,Mileena,Finisher,Fatality 2 (close),HK@3200,,,Left pad
+MK2,Mileena,Finisher,Friendship,D D D U+HK,,,Left pad
+MK2,Mileena,Finisher,Babality,D D D HK,,,Left pad
+MK2,Mileena,Finisher,Stage (close),F D F LK,,,Left pad
+MK2,Baraka,Special,Blade Spark,D B HP,1,L4 press,Right pad
+MK2,Baraka,Special,Blade Fury,B B B LP,1,R4 press,Right pad
+MK2,Baraka,Special,Blade Swipe,B+HP,1,L5 press,Right pad
+MK2,Baraka,Special,Double Kick,HK HK,1,R5 press,Right pad
+MK2,Baraka,Finisher,Fatality 1 (close),B B B B HP,,,Left pad
+MK2,Baraka,Finisher,Fatality 2 (close),B F D F LP,,,Left pad
+MK2,Baraka,Finisher,Friendship,U F F HK,,,Left pad
+MK2,Baraka,Finisher,Babality,F F F HK,,,Left pad
+MK2,Baraka,Finisher,Stage (close),F F D HK,,,Left pad
+MK2,Scorpion,Special,Spear,B B LP,1,L4 press,Right pad
+MK2,Scorpion,Special,Teleport,D B HP,1,R4 press,Right pad
+MK2,Scorpion,Special,Scissors,F D B LK,1,L5 press,Right pad
+MK2,Scorpion,Special,Air Throw (air),BL,1,R5 press,Right pad
+MK2,Scorpion,Finisher,Fatality 1 (sweep),{BL} U U HP,,,Left pad
+MK2,Scorpion,Finisher,Toasty (sweep),{BL} D D U U HP,,,Left pad
+MK2,Scorpion,Finisher,Fatality 2 (close),{HP} D F F F,,,Left pad
+MK2,Scorpion,Finisher,Friendship,B B D HK,,,Left pad
+MK2,Scorpion,Finisher,Babality,D B B HK,,,Left pad
+MK2,Scorpion,Finisher,Stage (close),D F F BL,,,Left pad
+MK2,Raiden,Special,Lightning,D F LP,1,L4 press,Right pad
+MK2,Raiden,Special,Torpedo,B B F,1,R4 press,Right pad
+MK2,Raiden,Special,Teleport,D U,1,L5 press,Right pad
+MK2,Raiden,Special,Electric Grab (2 players),HP@5200,1,R5 press,Right pad
+MK2,Raiden,Finisher,Fatality 1 (close),LK@3200 BL+LK,,,Left pad
+MK2,Raiden,Finisher,Fatality 2 (close),HP@4200,,,Left pad
+MK2,Raiden,Finisher,Friendship,D B F HK,,,Left pad
+MK2,Raiden,Finisher,Babality,D D U HK,,,Left pad
+MK2,Raiden,Finisher,Stage (close),{BL} U U U HP,,,Left pad
+MK3,Shang Tsung,Special,Single Fireball,B B HP,1,L4 tap,Right pad
+MK3,Shang Tsung,Special,Double Fireballs,B B F HP,1,R4 tap,Right pad
+MK3,Shang Tsung,Special,Triple Fireballs,B B F F HP,1,L5 tap,Right pad
+MK3,Shang Tsung,Special,Triple Ground Fireballs,F B B LK,1,R5 tap,Right pad
+MK3,Shang Tsung,Special,Morph Cyrax,BL BL BL,1,L4 hold,Right pad
+MK3,Shang Tsung,Special,Morph Jax,F F D LP,1,R4 hold,Right pad
+MK3,Shang Tsung,Special,Morph Kabal,LP BL HK,1,L5 hold,Right pad
+MK3,Shang Tsung,Special,Morph Kano,B F BL,1,R5 hold,Right pad
+MK3,Shang Tsung,Finisher,Fatality 1 (close),{LP} D F F D,,,Left pad
+MK3,Shang Tsung,Finisher,Fatality 2 (close),{LP} RN BL RN BL,,,Left pad
+MK3,Shang Tsung,Finisher,Animality (sweep),{HP} RN RN RN,,,Left pad
+MK3,Shang Tsung,Finisher,Babality,RN RN RN LK,,,Left pad
+MK3,Shang Tsung,Finisher,Friendship,LK RN RN D,,,Left pad
+MK3,Shang Tsung,Finisher,Stage,U U B LP,,,Left pad
+MK3,Shang Tsung,Special,Morph Kung Lao,RN RN BL RN,2,L4 tap,Right pad
+MK3,Shang Tsung,Special,Morph Liu Kang,D B U F D,2,R4 tap,Right pad
+MK3,Shang Tsung,Special,Morph Nightwolf,U U U,2,L5 tap,Right pad
+MK3,Shang Tsung,Special,Morph Sektor,D F B RN,2,R5 tap,Right pad
+MK3,Shang Tsung,Special,Morph Sheeva,F D F LK,2,L4 hold,Right pad
+MK3,Shang Tsung,Special,Morph Sindel,B D B LK,2,R4 hold,Right pad
+MK3,Shang Tsung,Special,Morph Sonya,D+RN+LP+BL,2,L5 hold,Right pad
+MK3,Shang Tsung,Special,Morph Stryker,F F F HK,2,R5 hold,Right pad
+MK3,Shang Tsung,Special,Morph Sub-Zero,F D F HP,3,L4 press,Right pad
+MK3,Sindel,Special,Fireball,F F LP,1,L4 press,Right pad
+MK3,Sindel,Special,Air Fireball (air),D F LK,1,R4 press,Right pad
+MK3,Sindel,Special,Scream,F F F HP,1,L5 press,Right pad
+MK3,Sindel,Special,Float,B B F HK,1,R5 press,Right pad
+MK3,Sindel,Finisher,Fatality 1 (sweep),RN RN BL RN BL,,,Left pad
+MK3,Sindel,Finisher,Fatality 2 (close),RN BL BL RN+BL,,,Left pad
+MK3,Sindel,Finisher,Animality (close),F F U HP,,,Left pad
+MK3,Sindel,Finisher,Babality,RN RN RN U,,,Left pad
+MK3,Sindel,Finisher,Friendship,RN RN RN RN RN RN U,,,Left pad
+MK3,Sindel,Finisher,Stage,D D D LP,,,Left pad
+MK3,Jax,Special,Single Shot,B F HP,1,L4 tap,Right pad
+MK3,Jax,Special,Double Shot,F F B B HP,1,R4 tap,Right pad
+MK3,Jax,Special,Bionic Rush,F F HK,1,L5 tap,Right pad
+MK3,Jax,Special,Ground Smash,LK@3200,1,R5 press,Right pad
+MK3,Jax,Special,Gotcha Grab,F F LP,1,L4 hold,Right pad
+MK3,Jax,Special,Backbreaker (air),BL,1,R4 hold,Right pad
+MK3,Jax,Special,Quadruple Slam (after throw),{LP} HP HP HP HP,1,L5 hold,Right pad
+MK3,Jax,Finisher,Fatality 1 (close),{BL} U D F U,,,Left pad
+MK3,Jax,Finisher,Fatality 2 (far),RN BL RN RN LK,,,Left pad
+MK3,Jax,Finisher,Animality (close),{LP} F F D F,,,Left pad
+MK3,Jax,Finisher,Babality,D D D LK,,,Left pad
+MK3,Jax,Finisher,Friendship,LK RN RN LK,,,Left pad
+MK3,Jax,Finisher,Stage,D F D LP,,,Left pad
+MK3,Kano,Special,Knife Throw,D B HP,1,L4 tap,Right pad
+MK3,Kano,Special,Knife Uppercut,D F HP,1,R4 press,Right pad
+MK3,Kano,Special,Roll,LK@3200,1,L5 press,Right pad
+MK3,Kano,Special,Strangle Grab,D F LP,1,R5 press,Right pad
+MK3,Kano,Special,Air Throw (air),BL,1,L4 hold,Right pad
+MK3,Kano,Finisher,Fatality 1 (close),{LP} F D D F,,,Left pad
+MK3,Kano,Finisher,Fatality 2 (sweep),LP BL BL HK,,,Left pad
+MK3,Kano,Finisher,Animality (close),{HP} BL BL BL,,,Left pad
+MK3,Kano,Finisher,Babality,F F D D LK,,,Left pad
+MK3,Kano,Finisher,Friendship,LK RN RN HK,,,Left pad
+MK3,Kano,Finisher,Stage,U U B LK,,,Left pad
+MK3,Liu Kang,Special,High Fireball,F F HP,1,L4 press,Right pad
+MK3,Liu Kang,Special,Low Fireball,F F LP,1,R4 press,Right pad
+MK3,Liu Kang,Special,Flying Kick,F F HK,1,L5 press,Right pad
+MK3,Liu Kang,Special,Bicycle Kick,LK@3200,1,R5 press,Right pad
+MK3,Liu Kang,Finisher,Fatality 1,F F D D LK,,,Left pad
+MK3,Liu Kang,Finisher,Fatality 2,[BL] U D U U BL+RN,,,Left pad
+MK3,Liu Kang,Finisher,Animality (sweep),{BL} D D U,,,Left pad
+MK3,Liu Kang,Finisher,Babality,D D D HK,,,Left pad
+MK3,Liu Kang,Finisher,Friendship,RN RN RN D+RN,,,Left pad
+MK3,Liu Kang,Finisher,Stage,RN BL BL LK,,,Left pad
+MK3,Sonya,Special,Energy Rings,D F LP,1,L4 press,Right pad
+MK3,Sonya,Special,Flying Punch,F B HP,1,R4 press,Right pad
+MK3,Sonya,Special,Leg Grab,D+LP+BL,1,L5 press,Right pad
+MK3,Sonya,Special,Bicycle Kick,B B D HK,1,R5 press,Right pad
+MK3,Sonya,Finisher,Fatality 1 (half),{BL+RN} U U B D,,,Left pad
+MK3,Sonya,Finisher,Fatality 2 (half),B F D D RN,,,Left pad
+MK3,Sonya,Finisher,Animality (close),{LP} B F D F,,,Left pad
+MK3,Sonya,Finisher,Babality,D D F LK,,,Left pad
+MK3,Sonya,Finisher,Friendship,B F B D+RN,,,Left pad
+MK3,Sonya,Finisher,Stage,F F D HP,,,Left pad
+MK3,Stryker,Special,High Grenade,D B HP,1,L4 press,Right pad
+MK3,Stryker,Special,Low Grenade,D B LP,1,R4 press,Right pad
+MK3,Stryker,Special,Baton Throw,F F HK,1,L5 press,Right pad
+MK3,Stryker,Special,Baton Trip,F B LP,1,R5 press,Right pad
+MK3,Stryker,Finisher,Fatality 1 (close),D F D F BL,,,Left pad
+MK3,Stryker,Finisher,Fatality 2 (far),F F F LK,,,Left pad
+MK3,Stryker,Finisher,Animality (sweep),RN RN RN BL,,,Left pad
+MK3,Stryker,Finisher,Babality,D F F B HP,,,Left pad
+MK3,Stryker,Finisher,Friendship,LP RN RN LP,,,Left pad
+MK3,Stryker,Finisher,Stage,F U U HK,,,Left pad
+MK3,Smoke,Special,Harpoon,B B LP,1,L4 press,Right pad
+MK3,Smoke,Special,Teleport Uppercut,F F LK,1,R4 press,Right pad
+MK3,Smoke,Special,Air Throw (air),BL,1,L5 press,Right pad
+MK3,Smoke,Special,Invisibility,{BL} U U RN,1,R5 press,Right pad
+MK3,Smoke,Finisher,Fatality 1 (far),{BL} U U F D,,,Left pad
+MK3,Smoke,Finisher,Fatality 2 (sweep),{RN+BL} D D F U,,,Left pad
+MK3,Smoke,Finisher,Animality (far),D F F BL,,,Left pad
+MK3,Smoke,Finisher,Babality,D D B B HK,,,Left pad
+MK3,Smoke,Finisher,Friendship,RN RN RN HK,,,Left pad
+MK3,Smoke,Finisher,Stage,F F D LK,,,Left pad
+MK3,Sub-Zero,Special,Ice Blast,D F LP,1,L4 tap,Right pad
+MK3,Sub-Zero,Special,Slide,B+LP+LK+BL,1,R4 tap,Right pad
+MK3,Sub-Zero,Special,Ice Clone,D B LP,1,L5 press,Right pad
+MK3,Sub-Zero,Special,Ice Shower,D F HP,1,R5 press,Right pad
+MK3,Sub-Zero,Special,Ice Shower Front,D F B HP,1,L4 hold,Right pad
+MK3,Sub-Zero,Special,Ice Shower Behind,D B F HP,1,R4 hold,Right pad
+MK3,Sub-Zero,Finisher,Fatality 1 (sweep),B B D B RN,,,Left pad
+MK3,Sub-Zero,Finisher,Fatality 2 (close),BL BL RN BL RN,,,Left pad
+MK3,Sub-Zero,Finisher,Animality (close),{BL} F F U U,,,Left pad
+MK3,Sub-Zero,Finisher,Babality,D B B HK,,,Left pad
+MK3,Sub-Zero,Finisher,Friendship,LK RN RN U,,,Left pad
+MK3,Sub-Zero,Finisher,Stage,B D F F HK,,,Left pad
+MK3,Cyrax,Special,Green Net,B B LK,1,L4 tap,Right pad
+MK3,Cyrax,Special,Teleport,F D BL,1,R4 tap,Right pad
+MK3,Cyrax,Special,Far Bomb Toss,{LK} F F HK,1,L5 press,Right pad
+MK3,Cyrax,Special,Near Bomb Toss,{LK} B B HK,1,R5 press,Right pad
+MK3,Cyrax,Special,Air Throw (opponent air),D F BL,1,L4 hold,Right pad
+MK3,Cyrax,Special,Air Throw (follow-up),LP,1,R4 hold,Right pad
+MK3,Cyrax,Finisher,Fatality 1 (close),D D U D HP,,,Left pad
+MK3,Cyrax,Finisher,Fatality 2 (close),D D F U RN,,,Left pad
+MK3,Cyrax,Finisher,Animality (close),U U D D,,,Left pad
+MK3,Cyrax,Finisher,Babality,F F B HP,,,Left pad
+MK3,Cyrax,Finisher,Friendship,RN RN RN U,,,Left pad
+MK3,Cyrax,Finisher,Stage,RN BL RN,,,Left pad
+MK3,Sektor,Special,Missile,F F LP,1,L4 press,Right pad
+MK3,Sektor,Special,Heat Seeking Missile,F D B HP,1,R4 press,Right pad
+MK3,Sektor,Special,Teleport Punch,F F LK,1,L5 press,Right pad
+MK3,Sektor,Finisher,Fatality 1 (sweep),LP RN RN BL,,,Left pad
+MK3,Sektor,Finisher,Fatality 2 (far),F F F B BL,,,Left pad
+MK3,Sektor,Finisher,Animality (close),F F D U,,,Left pad
+MK3,Sektor,Finisher,Babality,B D D D HK,,,Left pad
+MK3,Sektor,Finisher,Friendship,RN RN RN RN D,,,Left pad
+MK3,Sektor,Finisher,Stage,RN RN RN D,,,Left pad
+MK3,Nightwolf,Special,Shoulder Ram,F F LK,1,L4 press,Right pad
+MK3,Nightwolf,Special,Arrow Shot,D B LP,1,R4 press,Right pad
+MK3,Nightwolf,Special,Hatchet Swipe,D F HP,1,L5 press,Right pad
+MK3,Nightwolf,Special,Projectile Reflection,B B B HK,1,R5 press,Right pad
+MK3,Nightwolf,Finisher,Fatality 1 (close),[BL] U U B F BL,,,Left pad
+MK3,Nightwolf,Finisher,Fatality 2 (sweep),B B D HP,,,Left pad
+MK3,Nightwolf,Finisher,Animality (close),F F D D,,,Left pad
+MK3,Nightwolf,Finisher,Babality,F B F B LP,,,Left pad
+MK3,Nightwolf,Finisher,Friendship,RN RN RN D,,,Left pad
+MK3,Nightwolf,Finisher,Stage,RN RN BL,,,Left pad
+MK3,Sheeva,Special,Fireball,D F HP,1,L4 press,Right pad
+MK3,Sheeva,Special,Ground Stomp,B D B HK,1,R4 press,Right pad
+MK3,Sheeva,Special,Teleport Stomp,D U,1,L5 press,Right pad
+MK3,Sheeva,Finisher,Fatality 1 (close),F D D F LP,,,Left pad
+MK3,Sheeva,Finisher,Fatality 2 (close),{HK} B F F,,,Left pad
+MK3,Sheeva,Finisher,Animality (close),RN BL BL BL BL,,,Left pad
+MK3,Sheeva,Finisher,Babality,D D D B HK,,,Left pad
+MK3,Sheeva,Finisher,Stage,D F D F LP,,,Left pad
+MK3,Kung Lao,Special,Hat Throw,B F LP,1,L4 press,Right pad
+MK3,Kung Lao,Special,Diving Kick (air),D+HK,1,R4 press,Right pad
+MK3,Kung Lao,Special,Spinning Shield,F D F RN,1,L5 press,Right pad
+MK3,Kung Lao,Special,Teleport Attack,D U,1,R5 press,Right pad
+MK3,Kung Lao,Finisher,Fatality 1,RN BL RN BL D,,,Left pad
+MK3,Kung Lao,Finisher,Fatality 2 (close),F F B D HP,,,Left pad
+MK3,Kung Lao,Finisher,Animality (close),RN RN RN RN BL,,,Left pad
+MK3,Kung Lao,Finisher,Babality,D F F HP,,,Left pad
+MK3,Kung Lao,Finisher,Friendship,RN LP RN LK,,,Left pad
+MK3,Kung Lao,Finisher,Stage,D D F F LK,,,Left pad
+MK3,Kabal,Special,Fireball,B B HP,1,L4 press,Right pad
+MK3,Kabal,Special,Tornado Spin,B F LK,1,R4 press,Right pad
+MK3,Kabal,Special,Ground Razor,B B B RN,1,L5 press,Right pad
+MK3,Kabal,Finisher,Fatality 1 (sweep),D D B F BL,,,Left pad
+MK3,Kabal,Finisher,Fatality 2 (close),RN BL BL BL HK,,,Left pad
+MK3,Kabal,Finisher,Animality (close),{HP} F F D F,,,Left pad
+MK3,Kabal,Finisher,Babality,RN RN LK,,,Left pad
+MK3,Kabal,Finisher,Friendship,RN LK RN RN U,,,Left pad
+MK3,Kabal,Finisher,Stage,BL BL HK,,,Left pad
+MK4,Kai,Special,Falling Fireball,B B HP,1,L4 tap,Right pad
+MK4,Kai,Special,Rising Fireball,F F LP,1,R4 tap,Right pad
+MK4,Kai,Special,Flying Fist,D F HP,1,L5 tap,Right pad
+MK4,Kai,Special,Slide,D F LK,1,R5 tap,Right pad
+MK4,Kai,Special,Handstand,BL+LK,1,L4 hold,Right pad
+MK4,Kai,Special,Handstand Leg Spin (during handstand),LP,1,R4 hold,Right pad
+MK4,Kai,Special,Handstand Kick (during handstand),LK,1,L5 hold,Right pad
+MK4,Kai,Special,Spear (weapon),D B HK,1,R5 hold,Right pad
+MK4,Kai,Finisher,Fatality 1 (close),U F U B HK,,,Left pad
+MK4,Kai,Finisher,Fatality 2 (outside sweep),U U U D BL,,,Left pad
+MK4,Kai,Finisher,Prison,F F D BL,,,Left pad
+MK4,Kai,Finisher,Goro's Lair,B F D HK,,,Left pad
+MK4,Kai,Special,Handstand Exit,BL,2,L4 press,Right pad
+MK4,Raiden,Special,Spark,D B LP,1,L4 press,Right pad
+MK4,Raiden,Special,Torpedo,F F LK,1,R4 press,Right pad
+MK4,Raiden,Special,Teleport,D U,1,L5 press,Right pad
+MK4,Raiden,Special,Mallet (weapon),F B HP,1,R5 press,Right pad
+MK4,Raiden,Finisher,Fatality 1 (close),F B U U HK,,,Left pad
+MK4,Raiden,Finisher,Fatality 2 (close),D U U U HP,,,Left pad
+MK4,Raiden,Finisher,Prison,D F B BL,,,Left pad
+MK4,Raiden,Finisher,Goro's Lair,F F D LP,,,Left pad
+MK4,Shinnok,Special,Staff (weapon),B F LP,1,L4 tap,Right pad
+MK4,Shinnok,Special,Impersonate Kai,F F F LK,1,R4 tap,Right pad
+MK4,Shinnok,Special,Impersonate Raiden,D F F HP,1,L5 tap,Right pad
+MK4,Shinnok,Special,Impersonate Liu Kang,B B F HK,1,R5 tap,Right pad
+MK4,Shinnok,Special,Impersonate Reptile,B B F BL,1,L4 hold,Right pad
+MK4,Shinnok,Special,Impersonate Scorpion,F B LP,1,R4 hold,Right pad
+MK4,Shinnok,Special,Impersonate Jax,F D F HK,1,L5 hold,Right pad
+MK4,Shinnok,Special,Impersonate Reiko,B B B BL,1,R5 hold,Right pad
+MK4,Shinnok,Finisher,Fatality 1 (close),D B F D RN,,,Left pad
+MK4,Shinnok,Finisher,Fatality 2 (close),D U U D BL,,,Left pad
+MK4,Shinnok,Finisher,Prison,D D F HK,,,Left pad
+MK4,Shinnok,Finisher,Goro's Lair,D F B HP,,,Left pad
+MK4,Shinnok,Special,Impersonate Johnny Cage,D D HP,2,L4 tap,Right pad
+MK4,Shinnok,Special,Impersonate Jarek,B B LK,2,R4 tap,Right pad
+MK4,Shinnok,Special,Impersonate Tanya,B F D BL,2,L5 tap,Right pad
+MK4,Shinnok,Special,Impersonate Fujin,F F B HK,2,R5 press,Right pad
+MK4,Shinnok,Special,Impersonate Sub-Zero,D B LP,2,L4 hold,Right pad
+MK4,Shinnok,Special,Impersonate Quan Chi,F B F LK,2,R4 hold,Right pad
+MK4,Shinnok,Special,Impersonate Sonya,F D F HP,2,L5 hold,Right pad
+MK4,Liu Kang,Special,Fireball,F F HP,1,L4 tap,Right pad
+MK4,Liu Kang,Special,Low Fireball,F F LP,1,R4 press,Right pad
+MK4,Liu Kang,Special,Flying Kick,F F HK,1,L5 press,Right pad
+MK4,Liu Kang,Special,Bicycle Kick,LK@3200,1,R5 press,Right pad
+MK4,Liu Kang,Special,Sword (weapon),B F LK,1,L4 hold,Right pad
+MK4,Liu Kang,Finisher,Fatality 1 (sweep),F F F D HK+BL+LK,,,Left pad
+MK4,Liu Kang,Finisher,Fatality 2,F D D U HP,,,Left pad
+MK4,Liu Kang,Finisher,Prison,F F B LP,,,Left pad
+MK4,Liu Kang,Finisher,Goro's Lair,F F B HK,,,Left pad
+MK4,Reptile,Special,Acid Spit,D F HP,1,L4 tap,Right pad
+MK4,Reptile,Special,Invisibility,BL+HK,1,R4 press,Right pad
+MK4,Reptile,Special,Dash Punch,B F LP,1,L5 press,Right pad
+MK4,Reptile,Special,Super Krawl,B F LK,1,R5 press,Right pad
+MK4,Reptile,Special,Battle Axe (weapon),B B LK,1,L4 hold,Right pad
+MK4,Reptile,Finisher,Fatality 1 (close),{HP+LP+LK+HK} U,,,Left pad
+MK4,Reptile,Finisher,Fatality 2 (outside sweep),U D D D HP,,,Left pad
+MK4,Reptile,Finisher,Prison,D F F LP,,,Left pad
+MK4,Reptile,Finisher,Goro's Lair,D D F HK,,,Left pad
+MK4,Scorpion,Special,Spear,B B LP,1,L4 tap,Right pad
+MK4,Scorpion,Special,Teleport Punch,D B HP,1,R4 press,Right pad
+MK4,Scorpion,Special,Spit Fire,D F LP,1,L5 press,Right pad
+MK4,Scorpion,Special,Air Throw (air),BL,1,R5 press,Right pad
+MK4,Scorpion,Special,Sword (weapon),F F HK,1,L4 hold,Right pad
+MK4,Scorpion,Finisher,Fatality 1 (sweep),B F F B BL,,,Left pad
+MK4,Scorpion,Finisher,Fatality 2 (close),B F D U HP,,,Left pad
+MK4,Scorpion,Finisher,Prison,F F D D LK,,,Left pad
+MK4,Scorpion,Finisher,Goro's Lair,B F F LK,,,Left pad
+MK4,Jax,Special,Missile,D F LP,1,L4 tap,Right pad
+MK4,Jax,Special,Energy Wave,F F D LK,1,R4 tap,Right pad
+MK4,Jax,Special,Dash Punch,D B LP,1,L5 press,Right pad
+MK4,Jax,Special,Back Breaker (air),BL,1,R5 press,Right pad
+MK4,Jax,Special,Quad Throw (close),LP RN+BL+HK HP+LP+LK HP+BL+LK HP+LP+LK+HK,1,L4 hold,Right pad
+MK4,Jax,Special,Club (weapon),B D F HP,1,R4 hold,Right pad
+MK4,Jax,Finisher,Fatality 1 (close),{LK} F D F,,,Left pad
+MK4,Jax,Finisher,Fatality 2 (close),B F F D BL,,,Left pad
+MK4,Reiko,Special,Throw Shurikens,D F LP,1,L4 tap,Right pad
+MK4,Reiko,Special,Teleport,D U,1,R4 tap,Right pad
+MK4,Reiko,Special,Circular Teleport,B F LK,1,L5 press,Right pad
+MK4,Reiko,Special,Flip Kick,B D F HK,1,R5 press,Right pad
+MK4,Reiko,Special,Club (weapon),F D B HP,1,L4 hold,Right pad
+MK4,Reiko,Special,Teleport Slam follow-up,BL,1,R4 hold,Right pad
+MK4,Reiko,Finisher,Fatality 1 (close),F D F LP+BL+LK+HK,,,Left pad
+MK4,Reiko,Finisher,Fatality 2 (outside sweep),B B D D HK,,,Left pad
+MK4,Reiko,Finisher,Prison,D D B LP,,,Left pad
+MK4,Reiko,Finisher,Goro's Lair,F F D LK,,,Left pad
+MK4,Johnny Cage,Special,Low Fireball,D B LP,1,L4 tap,Right pad
+MK4,Johnny Cage,Special,High Fireball,D F HP,1,R4 tap,Right pad
+MK4,Johnny Cage,Special,Shadow Kick,B F LK,1,L5 press,Right pad
+MK4,Johnny Cage,Special,Shadow Uppercut,B D B HP,1,R5 press,Right pad
+MK4,Johnny Cage,Special,Crotch Punch,BL+LP,1,L4 hold,Right pad
+MK4,Johnny Cage,Special,Weapon,F D F LK,1,R4 hold,Right pad
+MK4,Johnny Cage,Finisher,Fatality 1 (close),F B D D HK,,,Left pad
+MK4,Johnny Cage,Finisher,Fatality 2 (close),D D F D BL,,,Left pad
+MK4,Johnny Cage,Finisher,Prison,D D F F HK,,,Left pad
+MK4,Johnny Cage,Finisher,Goro's Lair,B F F LK,,,Left pad
+MK4,Jarek,Special,Projectile,D B LP,1,L4 tap,Right pad
+MK4,Jarek,Special,Cannonball,B F LK,1,R4 press,Right pad
+MK4,Jarek,Special,Vertical Roll,F D F HP,1,L5 press,Right pad
+MK4,Jarek,Special,Ground Slam,B D B HK,1,R5 press,Right pad
+MK4,Jarek,Special,Sword (weapon),F F HP,1,L4 hold,Right pad
+MK4,Jarek,Finisher,Fatality 1 (close),F B F F LK,,,Left pad
+MK4,Jarek,Finisher,Fatality 2 (outside sweep),U U F F BL,,,Left pad
+MK4,Jarek,Finisher,Prison,F D F HK,,,Left pad
+MK4,Jarek,Finisher,Goro's Lair,B F F LP,,,Left pad
+MK4,Tanya,Special,Fireball,D F HP,1,L4 tap,Right pad
+MK4,Tanya,Special,Downward Fireball (air),D B LP,1,R4 press,Right pad
+MK4,Tanya,Special,Forward Drill Kick,F F LK,1,L5 press,Right pad
+MK4,Tanya,Special,Split Kick,F D B LK,1,R5 press,Right pad
+MK4,Tanya,Special,Boomerang (weapon),F F HK,1,L4 hold,Right pad
+MK4,Tanya,Finisher,Fatality 1 (close),D D U D HP+BL,,,Left pad
+MK4,Tanya,Finisher,Fatality 2 (close),D F D F HK,,,Left pad
+MK4,Tanya,Finisher,Prison,B F D HP,,,Left pad
+MK4,Tanya,Finisher,Goro's Lair,F F F LP,,,Left pad
+MK4,Fujin,Special,Whirlwind,F D LP,1,L4 tap,Right pad
+MK4,Fujin,Special,Flying Knee,D F HK,1,R4 tap,Right pad
+MK4,Fujin,Special,Dive Kick (air),D+LK,1,L5 press,Right pad
+MK4,Fujin,Special,Levitate,F D F HP,1,R5 press,Right pad
+MK4,Fujin,Special,Slam (while levitating),B F D LK,1,L4 hold,Right pad
+MK4,Fujin,Special,Crossbow (weapon),B B HP,1,R4 hold,Right pad
+MK4,Fujin,Finisher,Fatality 1 (sweep),BL+RN BL+RN BL+RN BL+RN,,,Left pad
+MK4,Fujin,Finisher,Fatality 2 (outside sweep),D F F U BL,,,Left pad
+MK4,Fujin,Finisher,Prison,D D D HK,,,Left pad
+MK4,Fujin,Finisher,Goro's Lair,B F B HP,,,Left pad
+MK4,Sub-Zero,Special,Freeze,D F LP,1,L4 press,Right pad
+MK4,Sub-Zero,Special,Ice Clone,D B HP,1,R4 press,Right pad
+MK4,Sub-Zero,Special,Slide,LP+BL+LK,1,L5 press,Right pad
+MK4,Sub-Zero,Special,Ice Club (weapon),D F HK,1,R5 press,Right pad
+MK4,Sub-Zero,Finisher,Fatality 1 (close),F B F D BL+RN+HP,,,Left pad
+MK4,Sub-Zero,Finisher,Fatality 2 (outside sweep),B B D B+HP,,,Left pad
+MK4,Sub-Zero,Finisher,Prison,D U U U HK,,,Left pad
+MK4,Sub-Zero,Finisher,Goro's Lair,D D D LK,,,Left pad
+MK4,Quan Chi,Special,Green Skull,F F LP,1,L4 tap,Right pad
+MK4,Quan Chi,Special,Weapon Steal,F B HP,1,R4 tap,Right pad
+MK4,Quan Chi,Special,Teleport Stomp,F D LK,1,L5 press,Right pad
+MK4,Quan Chi,Special,Air Throw (air),BL,1,R5 press,Right pad
+MK4,Quan Chi,Special,Slide,F F HK,1,L4 hold,Right pad
+MK4,Quan Chi,Special,Club (weapon),D B HK,1,R4 hold,Right pad
+MK4,Quan Chi,Finisher,Fatality 1 (close),{LK} F D F,,,Left pad
+MK4,Quan Chi,Finisher,Fatality 2 (outside sweep),U U D D LP,,,Left pad
+MK4,Quan Chi,Finisher,Prison,F F D HP,,,Left pad
+MK4,Quan Chi,Finisher,Goro's Lair,F F B LK,,,Left pad
+MK4,Sonya,Special,Fireball,D F LP,1,L4 tap,Right pad
+MK4,Sonya,Special,Leg Grab,D+LP+BL,1,R4 tap,Right pad
+MK4,Sonya,Special,Square Wave Punch,F B HP,1,L5 tap,Right pad
+MK4,Sonya,Special,Bicycle Kick,B B D HK,1,R5 press,Right pad
+MK4,Sonya,Special,Cartwheel,B D F LK,1,L4 hold,Right pad
+MK4,Sonya,Special,Air Throw (air),BL,1,R4 hold,Right pad
+MK4,Sonya,Special,Blade Wheel (weapon),F F LK,1,L5 hold,Right pad
+MK4,Sonya,Finisher,Fatality 1 (sweep),D D D U RN,,,Left pad
+MK4,Sonya,Finisher,Fatality 2 (outside sweep),U D D U HK,,,Left pad
+MK4,Sonya,Finisher,Prison,D D B B HK,,,Left pad
+MK4,Sonya,Finisher,Goro's Lair,F D F HP,,,Left pad

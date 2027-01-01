@@ -1,6 +1,6 @@
 # Steam Deck Controller Layouts
 
-A collection of Steam Input templates for Steam and non-Steam games. Includes left-handed RTS controls for Warcraft II: Battle.net Edition and experimental character-special controls for arcade UMK3 and Marvel vs. Capcom 2.
+A collection of Steam Input templates for Steam and non-Steam games. Includes left-handed RTS controls for Warcraft II: Battle.net Edition and experimental character-special controls for the standard arcade Mortal Kombat games and Marvel vs. Capcom 2.
 
 ## Warcraft II: Battle.net Edition
 
@@ -27,18 +27,27 @@ Use your existing **Update Controller Layouts** Desktop shortcut, restart Steam,
 
 **v1.2 change:** All listed specials have grip shortcuts. Fighters with more than four moves use tap and brief hold on shared grips; others keep instant press. Kano: R4 tap = charged Cannonball, R4 hold = Upward Cannonball, L4 tap = Knife Throw, L4 hold = Air Throw, L5 = Choke Grab, R5 = Knife Swipe. Hold about 250 ms and release promptly; prolonged holds can extend the macro inputs. Tap/hold timing needs testing on Steam Deck. All radial and finisher bindings are unchanged; v1.1 remains installed for rollback.
 
+## Mortal Kombat: Legacy Kollection — MK, MKII, MK3, MK4 (arcade)
+
+**New: four version-specific v1.0 BETA templates**, covering 49 fighter profiles with selected arcade special moves, morphs, weapon commands and finishers. Standard arcade only; no WaveNet or home versions. The existing UMK3 v1.2 profile remains unchanged (all 96 listed special/utility entries already have grip shortcuts).
+
+- [MK1–MK4 complete arcade package (ZIP)](mortal-kombat-legacy-kollection-arcade.zip)
+- [Installation and controller guide](mortal-kombat-legacy-kollection-arcade-guide.txt)
+- [Move inventory](mortal-kombat-legacy-kollection-arcade-move-inventory.csv)
+- [All character button assignments](mortal-kombat-legacy-kollection-arcade-grip-shortcuts.csv)
+
+Select the matching controller template for each game in Steam. Pick your fighter on the right trackpad once. All listed special entries have grip assignments: press L4/R4/L5/R5; brief hold for added moves, only where needed. L3 cycles additional banks for long move lists or returns to the roster; R3 flips facing. Right wheel remains available for special moves, left wheel for finishers and utilities. Verify the in-game virtual Xbox button mapping against the guide. Conventional arcade names are used; exact in-game names and timing remain unverified.
+
 ## Marvel vs. Capcom Fighting Collection: Arcade Classics — Marvel vs. Capcom 2
 
-**Latest: v1.0 BETA, Marvel vs. Capcom 2 arcade only.** All 56 playable fighters, 396 selected named special/hyper entries, manual facing switching and a universal mode designed around the collection's native Special and Hyper buttons. Normal gamepad controls retained.
+**Latest: v1.1 BETA, Marvel vs. Capcom 2 arcade only.** All 56 playable fighters; every one of the 396 previously listed named special and hyper entries now has a grip-button shortcut. Select a fighter once. Tap L3 to switch Special/Hyper button banks, hold L3 to reset to Universal, and click R3 to switch facing. Both named wheels remain intact. No two-button chord required for the named moves.
 
 - [Complete game package (ZIP)](marvel-vs-capcom-fighting-collection-mvc2.zip)
 - [Controls and installation guide](marvel-vs-capcom-fighting-collection-mvc2-guide.txt)
 - [Move inventory](marvel-vs-capcom-fighting-collection-mvc2-move-inventory.csv)
 - [Grip shortcut chart for all 56 fighters](marvel-vs-capcom-fighting-collection-mvc2-grip-shortcuts.csv)
 
-Use **Update Controller Layouts**, restart Steam, and select **MvC2 Arcade - Team Combat & Specials v1.0 BETA** under Templates for the collection. Launch Marvel vs. Capcom 2 only. Right trackpad = fighter picker and specials; left trackpad = hypers and team utilities; L4/L5 = special/hyper; R4/R5 = tap assist or brief hold tag; L3 = universal/reset; R3 = reverse facing in a named profile. Universal mode uses the collection's own Special/Hyper commands and can follow partners automatically. Named profiles do not detect the active fighter after tags or facing changes.
-
-The layout assumes Type A-style gamepad controls with X/Y/A/B = LP/HP/LK/HK, LB/LT = Special/Hyper and RB/RT = Assist 1/2; verify these assignments in the collection before testing. Static and mock installation checks passed, but the Steam client has not been tested with the 123 action sets and named move timing remains experimental. Use in offline play and training, not online competition.
+Use **Update Controller Layouts**, restart Steam, and select **MvC2 Arcade - Button Specials v1.1 BETA** under Templates for the collection. Launch MvC2 only. R1/R2 remain assists; universal retains R4/R5 tap assist/hold tag. L1/L2 retain the game's native Special/Hyper commands. Named profiles need manual selection after tags and facing changes. The original v1.0 template remains installed for rollback. The 235 action sets, tap/hold timing, move names, and exact in-game controls require physical testing. Offline/training use only.
 
 ## Install and update with Desktop shortcuts (no typing)
 

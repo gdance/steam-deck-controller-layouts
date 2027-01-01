@@ -1,0 +1,77 @@
+MORTAL KOMBAT LEGACY KOLLECTION — CLASSIC ARCADE BUTTON SHORTCUTS
+Four separate Steam Deck templates; original standard arcade games, offline/training only.
+
+INSTALL WITHOUT TYPING
+1. Desktop Mode: double-click Update Controller Layouts.
+2. Restart Steam and return to Gaming Mode.
+3. Open Mortal Kombat: Legacy Kollection > Controller Settings > Templates.
+4. Apply the matching template BEFORE launching the arcade game:
+   MK1 Arcade - Character Buttons v1.0 BETA
+   MK2 Arcade - Character Buttons v1.0 BETA
+   MK3 Arcade - Character Buttons v1.0 BETA
+   MK4 Arcade - Character Buttons v1.0 BETA
+   For Ultimate Mortal Kombat 3, use your existing UMK3 Arcade - Character Specials v1.2 BETA.
+   Not for WaveNet, handheld or console versions. No automatic detection of the selected game.
+
+GAME INPUT SETTINGS — IMPORTANT
+Use the same virtual Xbox button mapping as the existing UMK3 layout:
+X = High Punch, A = Low Punch, Y = High Kick, B = Low Kick.
+R1 / RB = Block; L1 / LB = Run where the game supports Run.
+D-pad / left stick = movement. Start/View = normal game menus.
+Check each arcade game's own control settings and training input display.
+These profiles assume these virtual buttons; they cannot change the game's own
+mapping. If it differs, set the game to the listed buttons. The mapping is not
+independently verified on the physical Steam Deck. MK1 and MK2 do not have Run.
+
+SELECT YOUR FIGHTER ONCE
+- Right trackpad: character group, then fighter. Touch and click your selection.
+- R3 (right stick click): switch facing left/right. Choose the direction
+  your fighter is facing. It is not automatically detected.
+- L4, R4, L5, R5 execute the four listed moves. A move with only one assigned
+  command uses immediate press. Where there are two, tap and release for
+  the first or hold approximately 250 ms for the second, then release promptly.
+  No two-button chord is required. Release direction controls first.
+- For a fighter with more than eight entries, L3 taps cycle through extra
+  banks (often morphs/impersonations); hold L3 for 500 ms to return to the
+  roster. For all other fighters, L3 returns to the roster directly.
+  R3 preserves the current bank. Right trackpad always displays that bank's moves.
+- Left trackpad: selected finishing moves and contextual utilities.
+  Finishers deliberately stay on the wheel so they do not fire by accident.
+- After morphing, a move from the new fighter requires selecting that fighter
+  profile or using manual controls. Morph back and reselect when appropriate.
+
+EXAMPLES (bank 1)
+    MK1 Scorpion: L4 Spear; R4 Teleport.
+    MK2 Sub-Zero: L4 Freeze; R4 Ground Freeze; L5 Slide.
+    MK3 Kano: L4 Knife Throw (tap) / Air Throw (hold); R4 Knife Uppercut;
+              L5 Roll (charge); R5 Strangle Grab.
+    MK4 Scorpion: L4 Spear (tap) / weapon (hold); R4 Teleport Punch;
+                  L5 Spit Fire; R5 Air Throw.
+Consult GRIP SHORTCUTS.csv for all names/banks and exact tap/hold assignments.
+Some moves need a state (air, close range, prior move, weapon, charge).
+Charge moves hold a virtual button for the required time, which can feel delayed.
+MK4's Dodge commands and picking up objects are on the left wheel.
+MK3 Mercy is on the left wheel and only works at the appropriate round/range.
+
+COVERAGE AND LIMITATIONS
+Seven MK1 fighters, twelve MK2 fighters, fifteen MK3 fighters (including Smoke),
+and fifteen MK4 fighters. MK4 includes standard named weapon commands;
+Shang Tsung and Shinnok have selected morph/impersonation commands.
+Move names use conventional arcade guide labels, NOT verified against the
+exact wording of today's Legacy Kollection in-game list. Some revisions and
+guides differ. Report screenshots if a label or input differs. Not all
+follow-ups, throws, combos, finishers, or revision-specific commands are covered.
+Some finishers require a second manual action, precise spacing, or state.
+Use the in-game moves list as the authority.
+These experimental templates are structurally verified and mock-installed;
+physical Steam Input parsing, tap/hold timing and all move sequences have NOT
+been gameplay tested. Test one profile in offline Training first. Do not use
+automated inputs for online competitive matches.
+
+REFERENCE INPUTS (game mechanics, original icons; no game assets)
+MK1: https://www.mksecrets.net/mk1/eng/mk-specialmoves.php
+MK2: https://www.mksecrets.net/mk2/eng/mk2-specialmoves.php
+MK3: https://www.mksecrets.net/mk3/eng/mk3-specialmoves.php
+MK4: https://gamefaqs.gamespot.com/arcade/583602-mortal-kombat-4/faqs/734
+MK4 cross-check: https://www.mksecrets.net/index.php?contentID=5984&lang=eng&section=mk4&title=Mortal-Kombat-4-Special-Moves-and-Finishers-Guide
+Sources sometimes disagree; the included data is our selected starting set.
